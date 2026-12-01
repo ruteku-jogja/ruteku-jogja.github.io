@@ -1,6 +1,6 @@
 /* RuteKu — mesin AI (search + aturan + penjelasan)
  * Berjalan di browser (window.RuteKu) dan di Node (module.exports) untuk pengujian.
- * Materi: P1–2 agen, P4–5 search (A*, UCS, BFS), P6 aturan + forward chaining.
+ * Materi: P1–2 agen, P4–5 search (A*, UCS, BFS; binary search untuk "harus sampai jam X"), P6 aturan + forward chaining.
  */
 (function (root) {
   'use strict';
@@ -378,8 +378,18 @@
   }
 
   function parseQuestion(model, text, nowMin) {
-    const t = ' ' + norm(text) + ' ';
-    const out = { raw: text, from: null, to: null, T: null, noTransfer: false, wheelchair: false, notes: [] };
+    let t = ' ' + norm(text) + ' ';
+    const out = { raw: text, from: null, to: null, T: null, arriveBy: null, noTransfer: false, wheelchair: false, notes: [] };
+    // batas tiba (F4): "harus sampai jam 8", "tiba sebelum jam 07 30", "sebelum pukul 9 pagi".
+    // Frasa ini dibuang dari kalimat supaya tidak terbaca sebagai jam berangkat atau bagian nama tempat.
+    const by = /(?:(?:harus|biar|supaya|agar|mau|pengen|ingin) )?(?:(?:sampai|sampe|nyampe|tiba)(?: di (?:sana|tujuan|kampus|kantor|sekolah))? (?:sebelum )?|sebelum )(?:jam|pukul|pkl) (\d{1,2})(?: (\d{2}))?(?: (pagi|siang|sore|malam))?/.exec(t);
+    if (by) {
+      let h = +by[1]; const mi = by[2] ? +by[2] : 0; const part = by[3];
+      if ((part === 'sore' || part === 'malam') && h < 12) h += 12;
+      if (part === 'siang' && h < 11) h += 12;
+      if (h <= 24 && mi < 60) out.arriveBy = h * 60 + mi;
+      t = t.slice(0, by.index) + ' ' + t.slice(by.index + by[0].length);
+    }
     // jam
     let m = /(?:jam|pukul|pkl)\s*(\d{1,2})(?:\s+(\d{2}))?\s*(pagi|siang|sore|malam)?/.exec(t) || /\b(\d{1,2}) (\d{2})\s*(pagi|siang|sore|malam)?\b/.exec(t);
     if (m) {
@@ -404,7 +414,8 @@
   }
 
   // ---------------------------------------------------------------- agen: perceive → think → act
-  function ask(model, q) {
+  // perceive: pertanyaan → fakta awal → forward chaining → permintaan pencarian
+  function prepare(model, q) {
     const T = q.T != null ? q.T : 7 * 60;
     const facts = [`jam_berangkat(${T})`];
     if (q.noTransfer) facts.push('preferensi(tanpa_transit)');
@@ -415,8 +426,13 @@
     const blocked = new Set([...kb.facts].filter((f) => f.startsWith('jalur_tidak_tersedia')).map((f) => f.slice(21, -1)));
     const avoid = new Set([...kb.facts].filter((f) => f.startsWith('hindari(')).map((f) => f.slice(8, -1)));
     const beta = kb.facts.has('beta(tinggi)') ? 30 : model.o.beta;
-    const from = q.from.id, to = q.to.id;
-    const req = { from, to, T, beta, blockedRoutes: blocked, avoid };
+    return { T, kb, req: { from: q.from.id, to: q.to.id, T, beta, blockedRoutes: blocked, avoid } };
+  }
+
+  function ask(model, q) {
+    if (q.arriveBy != null && q.T == null) return askArriveBy(model, q);
+    const { T, kb, req } = prepare(model, q);
+    const { from, blockedRoutes: blocked } = req;
     // waktu komputasi diukur berulang (median dari 7 kali) supaya adil antar-algoritma
     const timeIt = (fn) => { const ts = []; let r; for (let k = 0; k < 7; k++) { const t0 = now(); r = fn(); ts.push(now() - t0); } ts.sort((a, b) => a - b); r.ms = ts[3]; return r; };
     const astar = timeIt(() => search(model, req, 'astar'));
@@ -429,7 +445,42 @@
       const r = search(model, Object.assign({}, req, { firstRoute: ref }), 'astar');
       if (r.found) firstOptions.push({ ref, totalMin: r.totalMin, transfers: r.transfers, legs: r.legs, plan: r.plan });
     }
-    return { T, req, kb, astar, ucs, bfs, firstOptions };
+    // kontrafaktual untuk penjelasan (T4):
+    // (a) tanpa jalur utama: rute terbaik bila jalur yang paling lama dinaiki tidak ada;
+    // (b) ketinggalan bus: tiba di halte naik sesaat setelah bus pertama berangkat.
+    let without = null, missed = null;
+    const rides = astar.found ? astar.legs.filter((l) => l.type === 'ride') : [];
+    if (rides.length) {
+      const main = rides.reduce((a, b) => (b.rideMin > a.rideMin ? b : a));
+      const r = search(model, Object.assign({}, req, { blockedRoutes: new Set([...blocked, main.ref]) }), 'astar');
+      without = { ref: main.ref, found: r.found, totalMin: r.found ? r.totalMin : null, transfers: r.found ? r.transfers : null, refs: r.found ? [...new Set(r.legs.filter((l) => l.type === 'ride').map((l) => l.ref))] : [] };
+      const first = rides[0];
+      const atStop = first.depart - first.wait; // saat tiba di halte naik
+      const r2 = search(model, Object.assign({}, req, { T: T + (first.depart - atStop) + 0.5 }), 'astar');
+      missed = { ref: first.ref, depart: first.depart, latest: T + (first.depart - atStop), found: r2.found, arrive: r2.found ? r2.arrive : null };
+    }
+    return { T, req, kb, astar, ucs, bfs, firstOptions, without, missed, arriveBy: null };
+  }
+
+  // F4: "harus sampai jam X" → jam berangkat PALING LAMBAT yang masih tiba tepat waktu.
+  // Di model ini berangkat lebih lambat tidak pernah membuat tiba lebih awal (penumpang bisa menunggu bus),
+  // jadi jam tiba naik monoton terhadap jam berangkat dan cukup dicari dengan binary search (±8 kali A*).
+  function latestDeparture(model, q) {
+    const D = q.arriveBy;
+    const arriveAt = (T) => { const r = search(model, prepare(model, Object.assign({}, q, { T })).req, 'astar'); return r.found ? r.arrive : Infinity; };
+    let lo = Math.max(0, D - 240), hi = D;
+    if (arriveAt(lo) > D) return null;
+    while (hi - lo > 1) { const mid = Math.floor((lo + hi) / 2); if (arriveAt(mid) <= D) lo = mid; else hi = mid; }
+    return lo;
+  }
+  function askArriveBy(model, q) {
+    const T = latestDeparture(model, q);
+    // tidak mungkin tepat waktu: tampilkan rute paling awal (berangkat saat bus mulai beroperasi)
+    const open = Math.min(...Object.values(model.routes).map((r) => r.open));
+    const res = ask(model, Object.assign({}, q, { T: T === null ? Math.max(open, q.arriveBy - 240) : T, arriveBy: null }));
+    res.arriveBy = q.arriveBy;
+    res.arriveByFail = T === null;
+    return res;
   }
   const now = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
 
@@ -446,25 +497,55 @@
     const A = res.astar;
     if (!A.found) {
       const r1 = res.kb.trace.filter((x) => x.rule === 'R1');
-      return { headline: 'Maaf, saya tidak menemukan rute untuk jam itu.', steps: [], why: r1.length ? r1.map((x) => x.why) : ['Tidak ada kombinasi jalur dalam data (1A, 2A, 3A) yang menghubungkan kedua halte.'] };
+      // banyak jalur dengan jam yang sama: ringkas jadi satu kalimat per jam operasional
+      const byHours = {};
+      for (const x of r1) { const r = model.routes[x.fact.slice(21, -1)]; const k = `${fmt(r.open)}–${fmt(r.close)}`; (byHours[k] = byHours[k] || []).push(r.ref); }
+      const r1Why = Object.entries(byHours).map(([k, refs]) => `${refs.length === Object.keys(model.routes).length ? `Semua ${refs.length} jalur` : `Jalur ${refs.join(', ')}`} melayani penumpang ${k}, sedangkan jam berangkat ${fmt(res.T)}. Coba berangkat lebih pagi.`);
+      return { headline: 'Maaf, saya tidak menemukan rute untuk jam itu.', steps: [], why: r1.length ? r1Why : [`Tidak ada kombinasi jalur dalam data (${Object.keys(model.routes).join(', ')}) yang menghubungkan kedua halte.`] };
     }
     const steps = describeLegs(model, A.legs);
     const transferTxt = A.transfers === 0 ? 'tanpa transit' : `${A.transfers}× transit`;
-    const headline = `Perkiraan ${Math.round(A.totalMin)} menit, ${transferTxt}. Tiba ±${fmt(A.arrive)}.`;
+    let headline = `Perkiraan ${Math.round(A.totalMin)} menit, ${transferTxt}. Tiba ±${fmt(A.arrive)}.`;
     const why = [];
-    const alts = res.firstOptions.filter((o) => o.legs[0] && o.plan[0].ref !== (A.plan.find((p) => p.type === 'ride') || {}).ref);
+    if (res.arriveBy != null) {
+      if (res.arriveByFail) {
+        headline = `Tidak ada rute yang tiba sebelum ${fmt(res.arriveBy)}. Paling cepat tiba ±${fmt(A.arrive)}.`;
+        why.push(`Berangkat ${fmt(res.T)} pun baru tiba ±${fmt(A.arrive)}, ${Math.round(A.arrive - res.arriveBy)} menit setelah batas. Bus Trans Jogja mulai beroperasi ${fmt(Math.min(...Object.values(model.routes).map((r) => r.open)))} dan saya hanya mencari sampai 4 jam sebelum batas.`);
+      } else {
+        headline = `Berangkat paling lambat ${fmt(res.T)} supaya tiba ±${fmt(A.arrive)} (batas ${fmt(res.arriveBy)}).`;
+        why.push(`Jam berangkat dicari dengan binary search: berangkat ${fmt(res.T)} masih tiba ${fmt(A.arrive)}, sedangkan berangkat ${fmt(res.T + 1)} sudah lewat dari ${fmt(res.arriveBy)} karena harus menunggu bus berikutnya.`);
+      }
+    }
+    // alternatif jalur pertama: hanya yang rutenya benar-benar berbeda, paling banyak tiga yang tercepat
+    const same = JSON.stringify(A.plan);
+    const alts = res.firstOptions.filter((o) => o.legs[0] && o.plan[0].ref !== (A.plan.find((p) => p.type === 'ride') || {}).ref && JSON.stringify(o.plan) !== same)
+      .sort((a, b) => a.totalMin - b.totalMin).slice(0, 3);
     for (const o of alts) {
       const diff = Math.round(o.totalMin - A.totalMin);
-      const firstRide = o.legs.find((l) => l.type === 'ride');
-      if (diff > 0) why.push(`Kalau naik Jalur ${o.ref} dulu: ${Math.round(o.totalMin)} menit${o.transfers ? `, ${o.transfers}× transit` : ''} (${diff} menit lebih lama; tunggu bus ±${Math.round(firstRide.wait)} menit${o.transfers ? ', lalu transit' : ''}).`);
+      const w = Math.round(o.legs.find((l) => l.type === 'ride').wait);
+      if (diff > 0) why.push(`Kalau naik Jalur ${o.ref} dulu: ${Math.round(o.totalMin)} menit${o.transfers ? `, ${o.transfers}× transit` : ''} (${diff} menit lebih lama; ${w >= 1 ? `tunggu bus ±${w} menit` : 'bus langsung datang'}${o.transfers ? ', lalu transit' : ''}).`);
       else if (diff === 0) why.push(`Naik Jalur ${o.ref} dulu juga ${Math.round(o.totalMin)} menit; rute di atas dipilih karena transitnya ${A.transfers <= o.transfers ? 'tidak lebih banyak' : 'sama'}.`);
     }
     if (res.bfs.found && res.bfs.rides < A.rides) {
       why.push(`Rute dengan paling sedikit naik bus (BFS) hanya ${res.bfs.rides}× naik, tetapi ${Math.round(res.bfs.totalMin)} menit. Saya memilih yang lebih cepat${res.req.beta >= 30 ? '' : '; bilang "tanpa transit" kalau kamu lebih suka sekali naik'}.`);
     }
     if (res.req.beta >= 30 && A.transfers > 0) why.unshift(`Kamu minta tanpa transit, tetapi tidak ada satu jalur pun yang menghubungkan ${H(res.req.from)} dan ${H(res.req.to)} secara langsung. Ini rute dengan transit paling sedikit.`);
+    // tanpa jalur utama: seberapa penting jalur ini
+    const W = res.without;
+    if (W && !W.found) why.push(`Jalur ${W.ref} adalah kunci rute ini: tanpa jalur itu, tidak ada rute lain yang sampai pada jam tersebut.`);
+    else if (W) {
+      const d = Math.round(W.totalMin - A.totalMin);
+      const via = W.refs.map((r) => 'Jalur ' + r).join(' + ');
+      if (d >= 1) why.push(`Tanpa Jalur ${W.ref}, rute terbaik berikutnya (lewat ${via}) butuh ${Math.round(W.totalMin)} menit, ${d} menit lebih lama.`);
+      else if (via) why.push(`Lewat ${via} juga sekitar ${Math.round(W.totalMin)} menit; rute di atas dipilih karena ${W.transfers > A.transfers ? 'transitnya lebih sedikit' : 'sedikit lebih cepat'}.`);
+    }
+    // ketinggalan bus: seberapa ketat jadwalnya
+    const X = res.missed;
+    if (X && X.found && res.arriveBy == null && X.arrive - A.arrive >= 2) {
+      why.push(`Bus Jalur ${X.ref} yang dinaiki lewat pukul ${fmt(X.depart)}. Kalau tertinggal, kamu baru tiba ±${fmt(X.arrive)} (${Math.round(X.arrive - A.arrive)} menit lebih lambat), jadi usahakan sudah di halte sebelum ${fmt(X.latest)}.`);
+    }
     const refsAtFrom = [...new Set((model.routesAt[res.req.from] || []).map((x) => x.ref))];
-    if (refsAtFrom.length === 1) why.push(`${H(res.req.from)} hanya dilewati Jalur ${refsAtFrom[0]}, jadi keputusan utamanya adalah di mana turun${A.transfers ? ' dan transit' : ''}.`);
+    if (refsAtFrom.length === 1 && why.length < 2) why.push(`${H(res.req.from)} hanya dilewati Jalur ${refsAtFrom[0]}, jadi keputusan utamanya adalah di mana turun${A.transfers ? ' dan transit' : ''}.`);
     if (!why.length) why.push('Hanya rute ini yang masuk akal dari halte asal pada jam tersebut.');
     return { headline, steps, why };
   }
@@ -516,6 +597,6 @@
     return null;
   }
 
-  const api = { DEFAULTS, buildModel, waitAt, forwardChain, canTransfer, RULES, search, bfsFewestBoardings, evaluatePlan, parseQuestion, matchPlace, ask, explain, describeLegs, judge, randomMission, haversine, fmt, toMin };
+  const api = { DEFAULTS, buildModel, waitAt, forwardChain, canTransfer, RULES, search, bfsFewestBoardings, evaluatePlan, parseQuestion, matchPlace, prepare, ask, latestDeparture, explain, describeLegs, judge, randomMission, haversine, fmt, toMin };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.RuteKu = api;
 })(typeof window !== 'undefined' ? window : this);

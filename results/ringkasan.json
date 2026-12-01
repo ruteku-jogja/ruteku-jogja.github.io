@@ -3,21 +3,21 @@
     "pasangan": 300,
     "astar_sama_ucs": 300,
     "rata_halte": {
-      "astar": 45.6,
-      "ucs": 58.7,
-      "bfs": 58.7
+      "astar": 119.1,
+      "ucs": 177.5,
+      "bfs": 171.2
     },
-    "bfs_lebih_lambat": 106
+    "bfs_lebih_lambat": 191
   },
   "e2": {
-    "rute_dievaluasi": 715,
+    "rute_dievaluasi": 1308,
     "lebih_cepat_dari_astar": 0
   },
   "e3": [
-    "same",
     "slower",
     "invalid",
     "equal",
+    "same",
     "invalid_R1"
   ]
 }

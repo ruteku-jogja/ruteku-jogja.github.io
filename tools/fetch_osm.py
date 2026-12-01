@@ -1,7 +1,8 @@
 """Ambil data jalur Trans Jogja dari OpenStreetMap dan rapikan urutan haltenya.
 
 Jalankan (butuh internet):  python tools/fetch_osm.py 1A 2A 3A
-Lalu:                         python tools/build_data.py
+Tambah jalur tanpa mengubah jalur yang sudah ada:  python tools/fetch_osm.py --tambah 1B 2B
+Lalu:                         python tools/fetch_shapes.py && python tools/build_data.py
 
 Cara kerja:
 1. Ambil relation/<id>/full.json dari OSM API (satu request per jalur, dengan User-Agent sesuai kebijakan OSM).
@@ -24,7 +25,11 @@ R, LAT0 = 6371000.0, -7.79
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
-def fetch(rel_id):
+def fetch(rel_id, cache=None):
+    if cache:
+        p = pathlib.Path(cache) / f"{rel_id}.json"
+        if p.exists():
+            return json.loads(p.read_text(encoding="utf-8"))
     req = urllib.request.Request(f"https://api.openstreetmap.org/api/0.6/relation/{rel_id}/full.json", headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
@@ -37,6 +42,8 @@ def xy(lat, lon):
 def order_stops(members, coords):
     """members: daftar id platform sesuai urutan relation; coords: id -> (lat, lon)."""
     k = next((i for i, p in enumerate(members) if int(p) > 1e10), len(members))
+    if k < 3:  # relation baru (semua id besar): pakai urutan member apa adanya sebagai kerangka
+        k = len(members)
     core, extra, seen = [], [], set()
     for i, p in enumerate(members):
         if p in seen:
@@ -88,28 +95,48 @@ def order_stops(members, coords):
     return tour
 
 
-def main(refs):
+# warna cadangan bila relation OSM tidak punya tag colour (dibedakan dari warna jalur lain dan dari ungu animasi)
+PALETTE = ["#2E9E5B", "#B8338F", "#8A6D1F", "#0E8C8C", "#C2410C", "#4B5BD7", "#9C3D3D", "#5E7F1A", "#D63384", "#3F6E9E"]
+
+
+def main(refs, tambah=False, cache=None):
+    path = ROOT / "data" / "data.json"
     out = {"generated": datetime.date.today().isoformat(), "source": "OpenStreetMap (© OpenStreetMap contributors, ODbL)", "routes": [], "halte": {}}
+    if tambah and path.exists():  # jalur yang sudah ada dipertahankan persis (urutan halte, jadwal)
+        out = json.loads(path.read_text(encoding="utf-8"))
+        out["generated"] = datetime.date.today().isoformat()
+    used = {r["color"].upper() for r in out["routes"] if r.get("color")}
     for ref in refs:
+        if any(r["ref"] == ref for r in out["routes"]):
+            print(f"{ref} sudah ada, dilewati.")
+            continue
         rid = RELATIONS[ref]
         print(f"Mengambil {ref} (relation {rid}) ...")
-        j = fetch(rid)
+        j = fetch(rid, cache)
         rel = next(e for e in j["elements"] if e["type"] == "relation" and e["id"] == rid)
         nodes = {str(e["id"]): e for e in j["elements"] if e["type"] == "node"}
         members = [str(m["ref"]) for m in rel["members"] if m["type"] == "node" and m["role"].startswith("platform")]
         coords = {p: (nodes[p]["lat"], nodes[p]["lon"]) for p in members}
         order = order_stops(members, coords)
         t = rel.get("tags", {})
-        out["routes"].append({"ref": ref, "osm_id": rid, "name": t.get("name", ref), "interval": int(t.get("interval", 15)),
-                              "hours": t.get("opening_hours", "Mo-Su 05:30-20:30").replace("Mo-Su ", ""), "color": t.get("colour", ""),
+        color = t.get("colour", "")
+        if not color or color.upper() in used:
+            color = next(c for c in PALETTE if c.upper() not in used)
+        used.add(color.upper())
+        iv = "".join(ch for ch in t.get("interval", "15") if ch.isdigit()) or "15"
+        out["routes"].append({"ref": ref, "osm_id": rid, "name": t.get("name", ref), "interval": int(iv),
+                              "hours": t.get("opening_hours", "Mo-Su 05:30-20:30").replace("Mo-Su ", ""), "color": color,
                               "stops": [int(p) for p in order]})
         for p in order:
             n = nodes[p]; tg = n.get("tags", {})
             out["halte"][p] = [tg.get("name", p), round(n["lat"], 6), round(n["lon"], 6), tg.get("wheelchair", tg.get("ramp:wheelchair", ""))]
         print(f"  {len(order)} halte: " + " > ".join(out['halte'][p][0] for p in order[:6]) + " > ...")
-    (ROOT / "data" / "data.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-    print("Tersimpan di data/data.json. Jalankan python tools/build_data.py, lalu cek urutan di peta.")
+    path.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    print("Tersimpan di data/data.json. Jalankan python tools/fetch_shapes.py dan python tools/build_data.py, lalu cek urutan di peta.")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or ["1A", "2A", "3A"])
+    args = sys.argv[1:]
+    cache = args[args.index("--cache") + 1] if "--cache" in args else None
+    refs = [a for a in args if not a.startswith("--") and a != cache]
+    main(refs or ["1A", "2A", "3A"], tambah="--tambah" in args, cache=cache)

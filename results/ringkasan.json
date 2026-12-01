@@ -1,0 +1,23 @@
+{
+  "e1": {
+    "pasangan": 300,
+    "astar_sama_ucs": 300,
+    "rata_halte": {
+      "astar": 45.6,
+      "ucs": 58.7,
+      "bfs": 58.7
+    },
+    "bfs_lebih_lambat": 106
+  },
+  "e2": {
+    "rute_dievaluasi": 715,
+    "lebih_cepat_dari_astar": 0
+  },
+  "e3": [
+    "same",
+    "slower",
+    "invalid",
+    "equal",
+    "invalid_R1"
+  ]
+}

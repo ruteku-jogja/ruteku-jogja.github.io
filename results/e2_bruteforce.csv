@@ -1,0 +1,716 @@
+asal,tujuan,jam,rencana,menit,astar_menit,selisih_menit
+"Halte RRU Instiper 2","TPB Sorogenen (Wirosaban)","15.15","3A:Halte RRU Instiper 2>TPB Sorogenen (Wirosaban)",89.39,89.39,0
+"Halte RRU Instiper 2","TPB Sorogenen (Wirosaban)","15.15","3A:Halte RRU Instiper 2>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Sorogenen (Wirosaban)",245.39,89.39,156
+"Halte RRU Instiper 2","TPB Sorogenen (Wirosaban)","15.15","3A:Halte RRU Instiper 2>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB Sorogenen (Wirosaban)",245.39,89.39,156
+"Halte Janti Utara","Halte Ngeksigondo (Diklat PU)","18.30","3A:Halte Janti Utara>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Halte Ngeksigondo (Diklat PU)",119.02,98.02,21
+"Halte Janti Utara","Halte Ngeksigondo (Diklat PU)","18.30","3A:Halte Janti Utara>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Halte Ngeksigondo (Diklat PU)",119.02,98.02,21
+"Halte Janti Utara","Halte Ngeksigondo (Diklat PU)","18.30","3A:Halte Janti Utara>Malioboro 1 | 2A:Malioboro 1>Halte Ngeksigondo (Diklat PU)",140.02,98.02,42
+"Halte Janti Utara","Halte Ngeksigondo (Diklat PU)","18.30","3A:Halte Janti Utara>Malioboro 2 | 2A:Malioboro 2>Halte Ngeksigondo (Diklat PU)",140.02,98.02,42
+"Halte Janti Utara","Halte Ngeksigondo (Diklat PU)","18.30","3A:Halte Janti Utara>Malioboro 3 | 2A:Malioboro 3>Halte Ngeksigondo (Diklat PU)",140.02,98.02,42
+"Halte Tegal Gendu 1","TPB Gambiran 2","07.45","3A:Halte Tegal Gendu 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>TPB Gambiran 2",152.59,110.59,42
+"Halte Tegal Gendu 1","TPB Gambiran 2","07.45","3A:Halte Tegal Gendu 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>TPB Gambiran 2",152.59,110.59,42
+"Halte Tegal Gendu 1","TPB Gambiran 2","07.45","3A:Halte Tegal Gendu 1>Malioboro 1 | 2A:Malioboro 1>TPB Gambiran 2",152.59,110.59,42
+"Halte Tegal Gendu 1","TPB Gambiran 2","07.45","3A:Halte Tegal Gendu 1>Malioboro 2 | 2A:Malioboro 2>TPB Gambiran 2",152.59,110.59,42
+"Halte Tegal Gendu 1","TPB Gambiran 2","07.45","3A:Halte Tegal Gendu 1>Malioboro 3 | 2A:Malioboro 3>TPB Gambiran 2",152.59,110.59,42
+"Halte Tegal Gendu 1","TPB Gambiran 2","07.45","3A:Halte Tegal Gendu 1>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>TPB Gambiran 2",152.59,110.59,42
+"TPB SMA 5","LPP","09.00","3A:TPB SMA 5>Transmart Maguwo | 1A:Jayakarta>LPP",58.51,58.51,0
+"TPB SMP 9 Basen","Bethesda","07.45","2A:TPB SMP 9 Basen>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>Bethesda",72.45,51.45,21
+"TPB SMP 9 Basen","Bethesda","07.45","2A:TPB SMP 9 Basen>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>Bethesda",72.45,51.45,21
+"TPB SMP 9 Basen","Bethesda","07.45","2A:TPB SMP 9 Basen>Bethesda",51.45,51.45,0
+"TPB SMP 9 Basen","Bethesda","07.45","2A:TPB SMP 9 Basen>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Bethesda",198.45,51.45,147
+"Hyundai","LPP","09.00","1A:Hyundai>LPP",25.51,25.51,0
+"Hyundai","LPP","09.00","1A:Hyundai>De Britto | 1A:Gedung Wanita>LPP",80.51,25.51,55
+"Hyundai","LPP","09.00","1A:Hyundai>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>LPP",91.51,25.51,66
+"Hyundai","LPP","09.00","1A:Hyundai>Transmart Maguwo | 1A:Jayakarta>LPP",113.51,25.51,88
+"Hyundai","LPP","09.00","1A:Hyundai>KR 2 | 1A:KR 1>LPP",146.51,25.51,121
+"Hyundai","LPP","09.00","1A:Hyundai>RS Bhayangkara | 1A:RS. Bhayangkara>LPP",179.51,25.51,154
+"Hyundai","LPP","09.00","1A:Hyundai>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>LPP",190.51,25.51,165
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Eks Menara Kopi (Utara) | 3A:Eks Menara Kopi (Selatan)>TPB Gudang SGM 2",80.14,67.89,12.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Eks Menara Kopi (Selatan) | 3A:Eks Menara Kopi (Selatan)>TPB Gudang SGM 2",80.14,67.89,12.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Malioboro 1 | 3A:Malioboro 1>TPB Gudang SGM 2",80.14,67.89,12.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Malioboro 2 | 3A:Malioboro 2>TPB Gudang SGM 2",80.14,67.89,12.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Malioboro 3 | 3A:Malioboro 3>TPB Gudang SGM 2",80.14,67.89,12.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Halte Kol.Sugiono 1 (Pujokusuman) | 3A:Halte Kol.Sugiono 1 (Pujokusuman)>TPB Gudang SGM 2",68.14,67.89,0.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Halte Gedong Kuning | 3A:Halte Gedong Kuning>TPB Gudang SGM 2",212.14,67.89,144.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>TPB Gudang SGM 2",212.14,67.89,144.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>TPB Gudang SGM 2",212.14,67.89,144.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Kridosono | 3A:Kridosono>TPB Gudang SGM 2",152.14,67.89,84.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Halte RS dr. Yap | 3A:Halte Cik Di Tiro>TPB Gudang SGM 2",164.14,67.89,96.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>TPB SMPN 1 Yogyakarta | 3A:TPB Panti Rapih>TPB Gudang SGM 2",176.14,67.89,108.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>Terminal Condong Catur | 3A:Terminal Condong Catur>TPB Gudang SGM 2",212.14,67.89,144.26
+"Halte RRU Monjali 1","TPB Gudang SGM 2","17.45","2A:Halte RRU Monjali 1>TPB RRU Manggung | 3A:TPB RRU Manggung>TPB Gudang SGM 2",212.14,67.89,144.26
+"Halte Janti Utara","Mangkubumi 1","10.30","1A:Halte Janti Utara>Transmart Maguwo | 1A:Jayakarta>Mangkubumi 1",44.98,44.98,0
+"Halte Janti Utara","Mangkubumi 1","10.30","1A:Halte Janti Utara>KR 2 | 1A:KR 1>Mangkubumi 1",77.98,44.98,33
+"Halte Janti Utara","Mangkubumi 1","10.30","1A:Halte Janti Utara>RS Bhayangkara | 1A:RS. Bhayangkara>Mangkubumi 1",110.98,44.98,66
+"Halte Janti Utara","Mangkubumi 1","10.30","1A:Halte Janti Utara>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Mangkubumi 1",121.98,44.98,77
+"Halte Janti Utara","Mangkubumi 1","10.30","3A:Halte Janti Utara>Transmart Maguwo | 1A:Jayakarta>Mangkubumi 1",44.98,44.98,0
+"Gedung Wanita","Halte Cik Di Tiro","12.00","1A:Gedung Wanita>Manna Kampus | 3A:Manna Kampus>Halte Cik Di Tiro",141.78,31.49,110.29
+"Gedung Wanita","Halte Cik Di Tiro","12.00","1A:Gedung Wanita>Halte Janti Utara | 3A:Halte Janti Utara>Halte Cik Di Tiro",141.78,31.49,110.29
+"Gedung Wanita","Halte Cik Di Tiro","12.00","1A:Gedung Wanita>Transmart Maguwo | 3A:Transmart Maguwo>Halte Cik Di Tiro",141.78,31.49,110.29
+"Gedung Wanita","Halte Cik Di Tiro","12.00","1A:Gedung Wanita>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Halte Cik Di Tiro",141.78,31.49,110.29
+"Gedung Wanita","Halte Cik Di Tiro","12.00","1A:Gedung Wanita>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Halte Cik Di Tiro",141.78,31.49,110.29
+"Gedung Wanita","Halte Cik Di Tiro","12.00","1A:Gedung Wanita>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Halte Cik Di Tiro",141.78,31.49,110.29
+"TPB Gudang SGM","Halte Terminal Giwangan","07.45","3A:TPB Gudang SGM>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Halte Terminal Giwangan",180.06,24.06,156
+"TPB Gudang SGM","Halte Terminal Giwangan","07.45","3A:TPB Gudang SGM>TPB Gudang SGM 2 | 3A:TPB Gudang SGM>Halte Terminal Giwangan",36.06,24.06,12
+"TPB Gudang SGM","Halte Terminal Giwangan","07.45","3A:TPB Gudang SGM>Halte Terminal Giwangan",24.06,24.06,0
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>BPD Kalasan | 1A:Cupuwatu>Manna Kampus",123.62,68.62,55
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Cupuwatu | 1A:BPD Kalasan>Manna Kampus",134.62,68.62,66
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Ambarrukmo Plaza 1 | 1A:Ambarrukmo Plaza 2>Manna Kampus",68.62,68.62,0
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Gedung Wanita | 1A:De Britto>Manna Kampus",79.62,68.62,11
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Eks Menara Kopi (Utara) | 1A:Eks Menara Kopi (Selatan)>Manna Kampus",112.62,68.62,44
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Malioboro 1 | 1A:Teras Malioboro 2>Manna Kampus",134.62,68.62,66
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Teras Malioboro 2 | 1A:Malioboro 1>Manna Kampus",134.62,68.62,66
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Suryotomo | 1A:Progo>Manna Kampus",123.62,68.62,55
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Progo | 1A:Suryotomo>Manna Kampus",134.62,68.62,66
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Manna Kampus",145.62,68.62,77
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>De Britto | 1A:Gedung Wanita>Manna Kampus",178.62,68.62,110
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Manna Kampus",189.62,68.62,121
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Manna Kampus",123.62,68.62,55
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Halte Janti Utara | 3A:Halte Janti Utara>Manna Kampus",133,68.62,64.39
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Transmart Maguwo | 1A:Jayakarta>Manna Kampus",211.62,68.62,143
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>KR 2 | 1A:KR 1>Manna Kampus",244.62,68.62,176
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>RS Bhayangkara | 1A:RS. Bhayangkara>Manna Kampus",277.62,68.62,209
+"Terminal Prambanan","Manna Kampus","08.30","1A:Terminal Prambanan>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Manna Kampus",288.62,68.62,220
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>BPD Kalasan | 1A:Cupuwatu>RS Bhayangkara",155.43,14.6,140.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>KR 1 | 1A:KR 2>RS Bhayangkara",45.43,14.6,30.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Cupuwatu | 1A:BPD Kalasan>RS Bhayangkara",166.43,14.6,151.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Jayakarta | 1A:Transmart Maguwo>RS Bhayangkara",78.43,14.6,63.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Ambarrukmo Plaza 1 | 1A:Ambarrukmo Plaza 2>RS Bhayangkara",100.43,14.6,85.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Gedung Wanita | 1A:De Britto>RS Bhayangkara",111.43,14.6,96.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Eks Menara Kopi (Utara) | 1A:Eks Menara Kopi (Selatan)>RS Bhayangkara",144.43,14.6,129.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Malioboro 1 | 1A:Teras Malioboro 2>RS Bhayangkara",166.43,14.6,151.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Teras Malioboro 2 | 1A:Malioboro 1>RS Bhayangkara",166.43,14.6,151.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Suryotomo | 1A:Progo>RS Bhayangkara",155.43,14.6,140.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Progo | 1A:Suryotomo>RS Bhayangkara",166.43,14.6,151.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>RS Bhayangkara",177.43,14.6,162.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>De Britto | 1A:Gedung Wanita>RS Bhayangkara",210.43,14.6,195.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>RS Bhayangkara",221.43,14.6,206.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Transmart Maguwo | 1A:Jayakarta>RS Bhayangkara",243.43,14.6,228.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>KR 2 | 1A:KR 1>RS Bhayangkara",276.43,14.6,261.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Pasar Kalasan | 1A:Jalan Solo Kalasan>RS Bhayangkara",166.43,14.6,151.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Jalan Solo Kalasan | 1A:Pasar Kalasan>RS Bhayangkara",166.43,14.6,151.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>RS Bhayangkara",155.43,14.6,140.83
+"Terminal Prambanan","RS Bhayangkara","08.45","1A:Terminal Prambanan>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>RS Bhayangkara",320.43,14.6,305.83
+"Eks STIE Kerjasama","Santren","06.00","2A:Eks STIE Kerjasama>TPB Gambiran 2 | 2A:Jl. Perintis Kemerdekaan>Santren",88.93,88.93,0
+"Eks STIE Kerjasama","Santren","06.00","2A:Eks STIE Kerjasama>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>Santren",109.93,88.93,21
+"Eks STIE Kerjasama","Santren","06.00","2A:Eks STIE Kerjasama>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>Santren",109.93,88.93,21
+"Eks STIE Kerjasama","Santren","06.00","2A:Eks STIE Kerjasama>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>Santren",109.93,88.93,21
+"Eks STIE Kerjasama","Santren","06.00","2A:Eks STIE Kerjasama>Santren",88.93,88.93,0
+"Eks STIE Kerjasama","Santren","06.00","2A:Eks STIE Kerjasama>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Santren",235.93,88.93,147
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Eks Menara Kopi (Utara) | 1A:Eks Menara Kopi (Selatan)>Halte Janti Utara",54.42,54.42,0
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Malioboro 1 | 1A:Teras Malioboro 2>Halte Janti Utara",76.42,54.42,22
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Teras Malioboro 2 | 1A:Malioboro 1>Halte Janti Utara",76.42,54.42,22
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Suryotomo | 1A:Progo>Halte Janti Utara",65.42,54.42,11
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Progo | 1A:Suryotomo>Halte Janti Utara",76.42,54.42,22
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Halte Janti Utara",87.42,54.42,33
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>De Britto | 1A:Gedung Wanita>Halte Janti Utara",120.42,54.42,66
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Halte Janti Utara",131.42,54.42,77
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Halte Janti Utara",65.42,54.42,11
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Transmart Maguwo | 1A:Jayakarta>Halte Janti Utara",153.42,54.42,99
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>KR 2 | 1A:KR 1>Halte Janti Utara",186.42,54.42,132
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>RS Bhayangkara | 1A:RS. Bhayangkara>Halte Janti Utara",219.42,54.42,165
+"Superindo Urip Sumoharjo","Halte Janti Utara","09.30","1A:Superindo Urip Sumoharjo>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Halte Janti Utara",230.42,54.42,176
+"TPB Sorogenen (Wirosaban)","Kridosono","18.15","3A:TPB Sorogenen (Wirosaban)>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Kridosono",122.61,68.58,54.04
+"TPB Sorogenen (Wirosaban)","Kridosono","18.15","3A:TPB Sorogenen (Wirosaban)>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Kridosono",122.61,68.58,54.04
+"TPB Karangjati 2 (AM Sangaji)","Halte A.M. Sangaji 2","14.45","2A:TPB Karangjati 2 (AM Sangaji)>Halte A.M. Sangaji 2",7.58,7.58,0
+"TPB Karangjati 2 (AM Sangaji)","Halte A.M. Sangaji 2","14.45","2A:TPB Karangjati 2 (AM Sangaji)>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Halte A.M. Sangaji 2",154.58,7.58,147
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Halte Janti Utara | 1A:Halte Janti Utara>Terminal Prambanan",63.24,63.24,0
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Manna Kampus | 1A:Manna Kampus>Terminal Prambanan",63.24,63.24,0
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Transmart Maguwo | 1A:Transmart Maguwo>Terminal Prambanan",63.24,63.24,0
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Transmart Maguwo | 1A:Jayakarta>Terminal Prambanan",151.24,63.24,88
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Kantor Wilayah DJPb | 1A:Kantor Wilayah DJPb>Terminal Prambanan",63.24,63.24,0
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Maguwo Sambilegi | 1A:Maguwo Sambilegi>Terminal Prambanan",63.24,63.24,0
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Bandara Adisutjipto | 1A:Bandara Adisutjipto>Terminal Prambanan",63.24,63.24,0
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Selatan)>Terminal Prambanan",162.24,63.24,99
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Terminal Prambanan",173.24,63.24,110
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Kridosono | 1A:Kridosono>Terminal Prambanan",162.24,63.24,99
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Malioboro 1 | 1A:Malioboro 1>Terminal Prambanan",184.24,63.24,121
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Malioboro 1 | 1A:Teras Malioboro 2>Terminal Prambanan",184.24,63.24,121
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Malioboro 2 | 1A:Malioboro 2>Terminal Prambanan",184.24,63.24,121
+"TPB Blok O","Terminal Prambanan","17.15","3A:TPB Blok O>Malioboro 3 | 1A:Malioboro 3>Terminal Prambanan",184.24,63.24,121
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Teras Malioboro 2 | 1A:Malioboro 1>Ambarrukmo Plaza 2",45.86,34.86,11
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Suryotomo | 1A:Progo>Ambarrukmo Plaza 2",34.86,34.86,0
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Progo | 1A:Suryotomo>Ambarrukmo Plaza 2",45.86,34.86,11
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Ambarrukmo Plaza 2",56.86,34.86,22
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>De Britto | 1A:Gedung Wanita>Ambarrukmo Plaza 2",89.86,34.86,55
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Ambarrukmo Plaza 2",34.86,34.86,0
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Transmart Maguwo | 1A:Jayakarta>Ambarrukmo Plaza 2",122.86,34.86,88
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>KR 2 | 1A:KR 1>Ambarrukmo Plaza 2",155.86,34.86,121
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>RS Bhayangkara | 1A:RS. Bhayangkara>Ambarrukmo Plaza 2",188.86,34.86,154
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","1A:Malioboro 1>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Ambarrukmo Plaza 2",199.86,34.86,165
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","2A:Malioboro 1>Malioboro 2 | 1A:Malioboro 2>Ambarrukmo Plaza 2",56.86,34.86,22
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","2A:Malioboro 1>Malioboro 3 | 1A:Malioboro 3>Ambarrukmo Plaza 2",56.86,34.86,22
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","2A:Malioboro 1>Senopati 2 | 1A:Senopati 2>Ambarrukmo Plaza 2",56.86,34.86,22
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","2A:Malioboro 1>Kridosono | 1A:Kridosono>Ambarrukmo Plaza 2",100.86,34.86,66
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","2A:Malioboro 1>Bethesda | 1A:Bethesda>Ambarrukmo Plaza 2",144.86,34.86,110
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","3A:Malioboro 1>Malioboro 2 | 1A:Malioboro 2>Ambarrukmo Plaza 2",45.86,34.86,11
+"Malioboro 1","Ambarrukmo Plaza 2","10.15","3A:Malioboro 1>Malioboro 3 | 1A:Malioboro 3>Ambarrukmo Plaza 2",45.86,34.86,11
+"Halte Graha Asus Jakal","Teras Malioboro 2","06.15","3A:Halte Graha Asus Jakal>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Teras Malioboro 2",65.51,65.51,0
+"Halte Graha Asus Jakal","Teras Malioboro 2","06.15","3A:Halte Graha Asus Jakal>Malioboro 1 | 1A:Malioboro 1>Teras Malioboro 2",76.51,65.51,11
+"LPP","Terminal Jombor","15.15","1A:LPP>Bethesda | 2A:Bethesda>Terminal Jombor",65.77,65.77,0
+"LPP","Terminal Jombor","15.15","1A:LPP>Mangkubumi 1 | 2A:Mangkubumi 1>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Mangkubumi 2 | 2A:Mangkubumi 2>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Malioboro 1 | 2A:Malioboro 1>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Teras Malioboro 2 | 2A:Malioboro 1>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Malioboro 2 | 2A:Malioboro 2>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Malioboro 3 | 2A:Malioboro 3>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Senopati 2 | 2A:Senopati 2>Terminal Jombor",149.77,65.77,84
+"LPP","Terminal Jombor","15.15","1A:LPP>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Terminal Jombor",170.77,65.77,105
+"LPP","Terminal Jombor","15.15","1A:LPP>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Terminal Jombor",170.77,65.77,105
+"LPP","Terminal Jombor","15.15","1A:LPP>Kridosono | 2A:Kridosono>Terminal Jombor",107.77,65.77,42
+"Sudirman Bumiputera","TPB Panti Rapih","07.15","1A:Sudirman Bumiputera>Manna Kampus | 3A:Manna Kampus>TPB Panti Rapih",120.71,44.13,76.58
+"Sudirman Bumiputera","TPB Panti Rapih","07.15","1A:Sudirman Bumiputera>Halte Janti Utara | 3A:Halte Janti Utara>TPB Panti Rapih",120.71,44.13,76.58
+"Sudirman Bumiputera","TPB Panti Rapih","07.15","1A:Sudirman Bumiputera>Transmart Maguwo | 3A:Transmart Maguwo>TPB Panti Rapih",120.71,44.13,76.58
+"Sudirman Bumiputera","TPB Panti Rapih","07.15","1A:Sudirman Bumiputera>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>TPB Panti Rapih",120.71,44.13,76.58
+"Sudirman Bumiputera","TPB Panti Rapih","07.15","1A:Sudirman Bumiputera>Maguwo Sambilegi | 3A:Maguwo Sambilegi>TPB Panti Rapih",120.71,44.13,76.58
+"Sudirman Bumiputera","TPB Panti Rapih","07.15","1A:Sudirman Bumiputera>Bandara Adisutjipto | 3A:Bandara Adisutjipto>TPB Panti Rapih",120.71,44.13,76.58
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>Suryotomo | 1A:Progo>KR 2",55.52,55.52,0
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>Progo | 1A:Suryotomo>KR 2",66.52,55.52,11
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>KR 2",77.52,55.52,22
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>De Britto | 1A:Gedung Wanita>KR 2",110.52,55.52,55
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>KR 2",121.52,55.52,66
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>Transmart Maguwo | 1A:Jayakarta>KR 2",143.52,55.52,88
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>KR 2",55.52,55.52,0
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>RS Bhayangkara | 1A:RS. Bhayangkara>KR 2",209.52,55.52,154
+"Malioboro 3","KR 2","09.15","1A:Malioboro 3>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>KR 2",220.52,55.52,165
+"Malioboro 3","KR 2","09.15","2A:Malioboro 3>Senopati 2 | 1A:Senopati 2>KR 2",77.52,55.52,22
+"Malioboro 3","KR 2","09.15","2A:Malioboro 3>Kridosono | 1A:Kridosono>KR 2",132.52,55.52,77
+"Malioboro 3","KR 2","09.15","2A:Malioboro 3>Bethesda | 1A:Bethesda>KR 2",165.52,55.52,110
+"Kantor Wilayah DJPb","TPB Panti Rapih","06.15","1A:Kantor Wilayah DJPb>Maguwo Sambilegi | 3A:Maguwo Sambilegi>TPB Panti Rapih",132.71,60.71,72
+"Kantor Wilayah DJPb","TPB Panti Rapih","06.15","1A:Kantor Wilayah DJPb>Bandara Adisutjipto | 3A:Bandara Adisutjipto>TPB Panti Rapih",132.71,60.71,72
+"Kantor Wilayah DJPb","TPB Panti Rapih","06.15","3A:Kantor Wilayah DJPb>TPB Panti Rapih",60.71,60.71,0
+"Kantor Wilayah DJPb","TPB Panti Rapih","06.15","3A:Kantor Wilayah DJPb>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Panti Rapih",216.71,60.71,156
+"Kantor Wilayah DJPb","TPB Panti Rapih","06.15","3A:Kantor Wilayah DJPb>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB Panti Rapih",216.71,60.71,156
+"TPB Among Rogo Kota 2","Jl. Perintis Kemerdekaan","11.00","2A:TPB Among Rogo Kota 2>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Jl. Perintis Kemerdekaan",129.72,86.94,42.78
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>De Britto | 1A:Gedung Wanita>Transmart Maguwo",84.59,29.59,55
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Transmart Maguwo",95.59,29.59,66
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>Manna Kampus | 3A:Manna Kampus>Transmart Maguwo",30.87,29.59,1.28
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>Halte Janti Utara | 3A:Halte Janti Utara>Transmart Maguwo",30.87,29.59,1.28
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>Transmart Maguwo",29.59,29.59,0
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>KR 2 | 1A:KR 1>Transmart Maguwo",150.59,29.59,121
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>RS Bhayangkara | 1A:RS. Bhayangkara>Transmart Maguwo",183.59,29.59,154
+"YKPN","Transmart Maguwo","09.15","1A:YKPN>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Transmart Maguwo",194.59,29.59,165
+"Malioboro 2","RS. Bhayangkara","08.15","1A:Malioboro 2>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>RS. Bhayangkara",98.48,76.26,22.22
+"TPB Jogjatronik","TPB Among Rogo Kota 2","10.00","2A:TPB Jogjatronik>TPB Gambiran 2 | 2A:Jl. Perintis Kemerdekaan>TPB Among Rogo Kota 2",68.39,68.39,0
+"TPB Jogjatronik","TPB Among Rogo Kota 2","10.00","2A:TPB Jogjatronik>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>TPB Among Rogo Kota 2",89.39,68.39,21
+"TPB Jogjatronik","TPB Among Rogo Kota 2","10.00","2A:TPB Jogjatronik>TPB Among Rogo Kota 2",68.39,68.39,0
+"TPB Jogjatronik","TPB Among Rogo Kota 2","10.00","2A:TPB Jogjatronik>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>TPB Among Rogo Kota 2",215.39,68.39,147
+"Malioboro 3","Makam Gajah (Selatan)","18.30","1A:Malioboro 3>Senopati 2 | 2A:Senopati 2>Makam Gajah (Selatan)",79.82,58.82,21
+"Malioboro 3","Makam Gajah (Selatan)","18.30","1A:Malioboro 3>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Makam Gajah (Selatan)",79.82,58.82,21
+"Malioboro 3","Makam Gajah (Selatan)","18.30","1A:Malioboro 3>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Makam Gajah (Selatan)",79.82,58.82,21
+"Malioboro 3","Makam Gajah (Selatan)","18.30","2A:Malioboro 3>TPB Gambiran 2 | 2A:Jl. Perintis Kemerdekaan>Makam Gajah (Selatan)",58.82,58.82,0
+"Malioboro 3","Makam Gajah (Selatan)","18.30","2A:Malioboro 3>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>Makam Gajah (Selatan)",79.82,58.82,21
+"Malioboro 3","Makam Gajah (Selatan)","18.30","2A:Malioboro 3>Makam Gajah (Selatan)",58.82,58.82,0
+"Malioboro 3","Makam Gajah (Selatan)","18.30","3A:Malioboro 3>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Makam Gajah (Selatan)",79.82,58.82,21
+"TPB Lowanu","TPB Sorogenen (Wirosaban)","12.15","3A:TPB Lowanu>TPB Sorogenen (Wirosaban)",5.39,5.39,0
+"TPB Lowanu","TPB Sorogenen (Wirosaban)","12.15","3A:TPB Lowanu>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Sorogenen (Wirosaban)",161.39,5.39,156
+"TPB Lowanu","TPB Sorogenen (Wirosaban)","12.15","3A:TPB Lowanu>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB Sorogenen (Wirosaban)",161.39,5.39,156
+"Malioboro 3","Jayakarta","11.15","1A:Malioboro 3>KR 2 | 1A:KR 1>Jayakarta",82.93,43.05,39.89
+"Malioboro 3","Jayakarta","11.15","1A:Malioboro 3>RS Bhayangkara | 1A:RS. Bhayangkara>Jayakarta",115.93,43.05,72.89
+"Malioboro 3","Jayakarta","11.15","1A:Malioboro 3>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Jayakarta",126.93,43.05,83.89
+"Bethesda","De Britto","07.30","1A:Bethesda>Eks Menara Kopi (Utara) | 1A:Eks Menara Kopi (Selatan)>De Britto",41.7,41.7,0
+"Bethesda","De Britto","07.30","1A:Bethesda>Malioboro 1 | 1A:Teras Malioboro 2>De Britto",63.7,41.7,22
+"Bethesda","De Britto","07.30","1A:Bethesda>Teras Malioboro 2 | 1A:Malioboro 1>De Britto",63.7,41.7,22
+"Bethesda","De Britto","07.30","1A:Bethesda>Suryotomo | 1A:Progo>De Britto",52.7,41.7,11
+"Bethesda","De Britto","07.30","1A:Bethesda>Progo | 1A:Suryotomo>De Britto",63.7,41.7,22
+"Bethesda","De Britto","07.30","1A:Bethesda>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>De Britto",74.7,41.7,33
+"Bethesda","De Britto","07.30","1A:Bethesda>De Britto",52.7,41.7,11
+"Bethesda","De Britto","07.30","1A:Bethesda>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>De Britto",118.7,41.7,77
+"Bethesda","De Britto","07.30","1A:Bethesda>Transmart Maguwo | 1A:Jayakarta>De Britto",140.7,41.7,99
+"Bethesda","De Britto","07.30","1A:Bethesda>KR 2 | 1A:KR 1>De Britto",173.7,41.7,132
+"Bethesda","De Britto","07.30","1A:Bethesda>RS Bhayangkara | 1A:RS. Bhayangkara>De Britto",206.7,41.7,165
+"Bethesda","De Britto","07.30","1A:Bethesda>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>De Britto",217.7,41.7,176
+"Halte Ngeksigondo (Diklat PU)","Halte Prayan 2","17.45","2A:Halte Ngeksigondo (Diklat PU)>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>Halte Prayan 2",107.05,86.05,21
+"Halte Ngeksigondo (Diklat PU)","Halte Prayan 2","17.45","2A:Halte Ngeksigondo (Diklat PU)>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>Halte Prayan 2",107.05,86.05,21
+"Halte Ngeksigondo (Diklat PU)","Halte Prayan 2","17.45","2A:Halte Ngeksigondo (Diklat PU)>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>Halte Prayan 2",107.05,86.05,21
+"Halte Ngeksigondo (Diklat PU)","Halte Prayan 2","17.45","2A:Halte Ngeksigondo (Diklat PU)>Halte Prayan 2",86.05,86.05,0
+"Halte Ngeksigondo (Diklat PU)","Halte Prayan 2","17.45","2A:Halte Ngeksigondo (Diklat PU)>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Halte Prayan 2",233.05,86.05,147
+"SDN Kintelan","Halte RSI Hidayatullah","12.00","2A:SDN Kintelan>Halte RSI Hidayatullah",21.47,21.47,0
+"SDN Kintelan","Halte RSI Hidayatullah","12.00","2A:SDN Kintelan>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Halte RSI Hidayatullah",168.47,21.47,147
+"Halte Prayan 2","Jl. Perintis Kemerdekaan","18.15","2A:Halte Prayan 2>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Jl. Perintis Kemerdekaan",93.72,92.94,0.78
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Malioboro 1 | 1A:Teras Malioboro 2>Suryotomo",77.6,66.6,11
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Teras Malioboro 2 | 1A:Malioboro 1>Suryotomo",77.6,66.6,11
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Suryotomo",66.6,66.6,0
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Suryotomo",88.6,66.6,22
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>De Britto | 1A:Gedung Wanita>Suryotomo",121.6,66.6,55
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Suryotomo",132.6,66.6,66
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Transmart Maguwo | 1A:Jayakarta>Suryotomo",154.6,66.6,88
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>KR 2 | 1A:KR 1>Suryotomo",187.6,66.6,121
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>RS Bhayangkara | 1A:RS. Bhayangkara>Suryotomo",220.6,66.6,154
+"Cupuwatu","Suryotomo","17.00","1A:Cupuwatu>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Suryotomo",231.6,66.6,165
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Eks Menara Kopi (Selatan) | 3A:Eks Menara Kopi (Selatan)>TPB Gudang SGM 2",77.14,52.89,24.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Kridosono | 3A:Kridosono>TPB Gudang SGM 2",77.14,52.89,24.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Manna Kampus | 3A:Manna Kampus>TPB Gudang SGM 2",161.14,52.89,108.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Halte Janti Utara | 3A:Halte Janti Utara>TPB Gudang SGM 2",161.14,52.89,108.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Transmart Maguwo | 3A:Transmart Maguwo>TPB Gudang SGM 2",161.14,52.89,108.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>TPB Gudang SGM 2",161.14,52.89,108.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Maguwo Sambilegi | 3A:Maguwo Sambilegi>TPB Gudang SGM 2",161.14,52.89,108.26
+"Progo","TPB Gudang SGM 2","18.00","1A:Progo>Bandara Adisutjipto | 3A:Bandara Adisutjipto>TPB Gudang SGM 2",161.14,52.89,108.26
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Bethesda | 2A:Bethesda>Terminal Condong Catur",51.95,51.95,0
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Mangkubumi 1 | 2A:Mangkubumi 1>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Mangkubumi 2 | 2A:Mangkubumi 2>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Malioboro 1 | 2A:Malioboro 1>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Teras Malioboro 2 | 2A:Malioboro 1>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Malioboro 2 | 2A:Malioboro 2>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Malioboro 3 | 2A:Malioboro 3>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Senopati 2 | 2A:Senopati 2>Terminal Condong Catur",135.95,51.95,84
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Terminal Condong Catur",156.95,51.95,105
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Terminal Condong Catur",156.95,51.95,105
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Kridosono | 2A:Kridosono>Terminal Condong Catur",93.95,51.95,42
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Manna Kampus | 3A:Manna Kampus>Terminal Condong Catur",116.23,51.95,64.28
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Halte Janti Utara | 3A:Halte Janti Utara>Terminal Condong Catur",116.23,51.95,64.28
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Transmart Maguwo | 3A:Transmart Maguwo>Terminal Condong Catur",116.23,51.95,64.28
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Terminal Condong Catur",116.23,51.95,64.28
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Terminal Condong Catur",116.23,51.95,64.28
+"Halte Janti Selatan","Terminal Condong Catur","13.00","1A:Halte Janti Selatan>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Terminal Condong Catur",116.23,51.95,64.28
+"TPB RRU PJN","Halte Kusumanegara 4","16.15","3A:TPB RRU PJN>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Halte Kusumanegara 4",127.74,127.74,0
+"TPB RRU PJN","Halte Kusumanegara 4","16.15","3A:TPB RRU PJN>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Halte Kusumanegara 4",127.74,127.74,0
+"TPB RRU PJN","Halte Kusumanegara 4","16.15","3A:TPB RRU PJN>Malioboro 1 | 2A:Malioboro 1>Halte Kusumanegara 4",127.74,127.74,0
+"TPB RRU PJN","Halte Kusumanegara 4","16.15","3A:TPB RRU PJN>Malioboro 2 | 2A:Malioboro 2>Halte Kusumanegara 4",127.74,127.74,0
+"TPB RRU PJN","Halte Kusumanegara 4","16.15","3A:TPB RRU PJN>Malioboro 3 | 2A:Malioboro 3>Halte Kusumanegara 4",127.74,127.74,0
+"TPB RRU PJN","Halte Kusumanegara 4","16.15","3A:TPB RRU PJN>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Halte Kusumanegara 4",127.74,127.74,0
+"Halte Katamso 1","Transmart Maguwo","15.15","2A:Halte Katamso 1>Halte Gedong Kuning | 3A:Halte Gedong Kuning>Transmart Maguwo",54.87,54.59,0.28
+"Halte Katamso 1","Transmart Maguwo","15.15","2A:Halte Katamso 1>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>Transmart Maguwo",54.87,54.59,0.28
+"Halte Katamso 1","Transmart Maguwo","15.15","2A:Halte Katamso 1>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>Transmart Maguwo",54.87,54.59,0.28
+"Halte Katamso 1","Transmart Maguwo","15.15","2A:Halte Katamso 1>Kridosono | 1A:Kridosono>Transmart Maguwo",87.59,54.59,33
+"Halte Katamso 1","Transmart Maguwo","15.15","2A:Halte Katamso 1>Bethesda | 1A:Bethesda>Transmart Maguwo",131.59,54.59,77
+"Tamansari","TPB Lapangan Karang","11.30","3A:Tamansari>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Lapangan Karang",47.46,47.46,0
+"Tamansari","TPB Lapangan Karang","11.30","3A:Tamansari>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB Lapangan Karang",47.46,47.46,0
+"TPB Panti Rapih","TPB MT Haryono 1 (Jokteng Kulon)","11.00","3A:TPB Panti Rapih>TPB MT Haryono 1 (Jokteng Kulon)",37.11,37.11,0
+"TPB Panti Rapih","TPB MT Haryono 1 (Jokteng Kulon)","11.00","3A:TPB Panti Rapih>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB MT Haryono 1 (Jokteng Kulon)",193.11,37.11,156
+"TPB Panti Rapih","TPB MT Haryono 1 (Jokteng Kulon)","11.00","3A:TPB Panti Rapih>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB MT Haryono 1 (Jokteng Kulon)",193.11,37.11,156
+"Ambarrukmo Plaza 2","Jayakarta","08.45","1A:Ambarrukmo Plaza 2>KR 2 | 1A:KR 1>Jayakarta",56.93,14.32,42.61
+"Ambarrukmo Plaza 2","Jayakarta","08.45","1A:Ambarrukmo Plaza 2>RS Bhayangkara | 1A:RS. Bhayangkara>Jayakarta",89.93,14.32,75.61
+"Ambarrukmo Plaza 2","Jayakarta","08.45","1A:Ambarrukmo Plaza 2>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Jayakarta",100.93,14.32,86.61
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Malioboro 1 | 1A:Teras Malioboro 2>Suryotomo",71.6,60.6,11
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Teras Malioboro 2 | 1A:Malioboro 1>Suryotomo",71.6,60.6,11
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Suryotomo",60.6,60.6,0
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Suryotomo",82.6,60.6,22
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>De Britto | 1A:Gedung Wanita>Suryotomo",115.6,60.6,55
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Suryotomo",126.6,60.6,66
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Transmart Maguwo | 1A:Jayakarta>Suryotomo",148.6,60.6,88
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>KR 2 | 1A:KR 1>Suryotomo",181.6,60.6,121
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>RS Bhayangkara | 1A:RS. Bhayangkara>Suryotomo",214.6,60.6,154
+"Cupuwatu","Suryotomo","07.45","1A:Cupuwatu>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Suryotomo",225.6,60.6,165
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>TPB Gambiran 2 | 2A:Jl. Perintis Kemerdekaan>TPB RRU Manggung",108.39,108.39,0
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>TPB RRU Manggung",129.39,108.39,21
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>Halte Gedong Kuning | 3A:Halte Gedong Kuning>TPB RRU Manggung",114.83,108.39,6.44
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>TPB RRU Manggung",114.83,108.39,6.44
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>TPB RRU Manggung",114.83,108.39,6.44
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>TPB RRU Manggung",129.39,108.39,21
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>TPB RRU Manggung",129.39,108.39,21
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>Terminal Condong Catur | 3A:Terminal Condong Catur>TPB RRU Manggung",114.83,108.39,6.44
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>TPB RRU Manggung",108.39,108.39,0
+"Halte Katamso 1","TPB RRU Manggung","11.30","2A:Halte Katamso 1>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>TPB RRU Manggung",255.39,108.39,147
+"TPB Jl. Mayjen Sutoyo (Plengkung Gading)","TPB Tegal Turi 1","06.30","3A:TPB Jl. Mayjen Sutoyo (Plengkung Gading)>TPB Tegal Turi 1",92.62,92.62,0
+"TPB Jl. Mayjen Sutoyo (Plengkung Gading)","TPB Tegal Turi 1","06.30","3A:TPB Jl. Mayjen Sutoyo (Plengkung Gading)>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Tegal Turi 1",248.62,92.62,156
+"TPB Jl. Mayjen Sutoyo (Plengkung Gading)","TPB Tegal Turi 1","06.30","3A:TPB Jl. Mayjen Sutoyo (Plengkung Gading)>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB Tegal Turi 1",248.62,92.62,156
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","1A:Halte Janti Utara>Transmart Maguwo | 3A:Transmart Maguwo>TPB MT Haryono 1 (Jokteng Kulon)",106.11,70.11,36
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","1A:Halte Janti Utara>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>TPB MT Haryono 1 (Jokteng Kulon)",106.11,70.11,36
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","1A:Halte Janti Utara>Maguwo Sambilegi | 3A:Maguwo Sambilegi>TPB MT Haryono 1 (Jokteng Kulon)",106.11,70.11,36
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","1A:Halte Janti Utara>Bandara Adisutjipto | 3A:Bandara Adisutjipto>TPB MT Haryono 1 (Jokteng Kulon)",106.11,70.11,36
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","3A:Halte Janti Utara>TPB MT Haryono 1 (Jokteng Kulon)",94.11,70.11,24
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","3A:Halte Janti Utara>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB MT Haryono 1 (Jokteng Kulon)",250.11,70.11,180
+"Halte Janti Utara","TPB MT Haryono 1 (Jokteng Kulon)","10.15","3A:Halte Janti Utara>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB MT Haryono 1 (Jokteng Kulon)",250.11,70.11,180
+"TPB Polsek Depok Timur","TPB Fakultas Biologi UGM","06.30","3A:TPB Polsek Depok Timur>TPB Fakultas Biologi UGM",26.17,26.17,0
+"TPB Polsek Depok Timur","TPB Fakultas Biologi UGM","06.30","3A:TPB Polsek Depok Timur>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Fakultas Biologi UGM",182.17,26.17,156
+"TPB Polsek Depok Timur","TPB Fakultas Biologi UGM","06.30","3A:TPB Polsek Depok Timur>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB Fakultas Biologi UGM",182.17,26.17,156
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Bethesda | 2A:Bethesda>TPB PDAM Monjali",56.01,56.01,0
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Mangkubumi 1 | 2A:Mangkubumi 1>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Mangkubumi 2 | 2A:Mangkubumi 2>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Malioboro 1 | 2A:Malioboro 1>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Teras Malioboro 2 | 2A:Malioboro 1>TPB PDAM Monjali",161.01,56.01,105
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Malioboro 2 | 2A:Malioboro 2>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Malioboro 3 | 2A:Malioboro 3>TPB PDAM Monjali",140.01,56.01,84
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Senopati 2 | 2A:Senopati 2>TPB PDAM Monjali",161.01,56.01,105
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>TPB PDAM Monjali",161.01,56.01,105
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>TPB PDAM Monjali",161.01,56.01,105
+"Superindo Urip Sumoharjo","TPB PDAM Monjali","10.45","1A:Superindo Urip Sumoharjo>Kridosono | 2A:Kridosono>TPB PDAM Monjali",98.01,56.01,42
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>Terminal Condong Catur",123.95,60.95,63
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Terminal Condong Catur",144.95,60.95,84
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>TPB Gambiran 2 | 2A:Jl. Perintis Kemerdekaan>Terminal Condong Catur",123.95,60.95,63
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>Terminal Condong Catur",144.95,60.95,84
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Halte Gedong Kuning | 3A:Halte Gedong Kuning>Terminal Condong Catur",134.23,60.95,73.28
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>Terminal Condong Catur",134.23,60.95,73.28
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>Terminal Condong Catur",134.23,60.95,73.28
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>Terminal Condong Catur",144.95,60.95,84
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>Terminal Condong Catur",144.95,60.95,84
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Terminal Condong Catur",123.95,60.95,63
+"Halte RRU Monjali 1","Terminal Condong Catur","12.30","2A:Halte RRU Monjali 1>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Terminal Condong Catur",270.95,60.95,210
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Jayakarta | 3A:Transmart Maguwo>Halte Terminal Giwangan",159.06,111.06,48
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Eks Menara Kopi (Utara) | 3A:Eks Menara Kopi (Selatan)>Halte Terminal Giwangan",123.06,111.06,12
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Malioboro 1 | 3A:Malioboro 1>Halte Terminal Giwangan",111.06,111.06,0
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Teras Malioboro 2 | 3A:Malioboro 1>Halte Terminal Giwangan",123.06,111.06,12
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Malioboro 2 | 3A:Malioboro 2>Halte Terminal Giwangan",123.06,111.06,12
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Malioboro 3 | 3A:Malioboro 3>Halte Terminal Giwangan",123.06,111.06,12
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Eks Menara Kopi (Selatan) | 3A:Eks Menara Kopi (Selatan)>Halte Terminal Giwangan",147.06,111.06,36
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Kridosono | 3A:Kridosono>Halte Terminal Giwangan",147.06,111.06,36
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Manna Kampus | 3A:Manna Kampus>Halte Terminal Giwangan",231.06,111.06,120
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Halte Janti Utara | 3A:Halte Janti Utara>Halte Terminal Giwangan",231.06,111.06,120
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Transmart Maguwo | 3A:Transmart Maguwo>Halte Terminal Giwangan",231.06,111.06,120
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Halte Terminal Giwangan",231.06,111.06,120
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Halte Terminal Giwangan",231.06,111.06,120
+"KR 1","Halte Terminal Giwangan","14.30","1A:KR 1>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Halte Terminal Giwangan",231.06,111.06,120
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Mangkubumi 1 | 2A:Mangkubumi 1>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Mangkubumi 2 | 2A:Mangkubumi 2>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Malioboro 1 | 2A:Malioboro 1>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Teras Malioboro 2 | 2A:Malioboro 1>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Malioboro 2 | 2A:Malioboro 2>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Malioboro 3 | 2A:Malioboro 3>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Senopati 2 | 2A:Senopati 2>TPB Among Rogo Kota 2",125.39,125.39,0
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>TPB Among Rogo Kota 2",146.39,125.39,21
+"BPD Kalasan","TPB Among Rogo Kota 2","16.45","1A:BPD Kalasan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>TPB Among Rogo Kota 2",146.39,125.39,21
+"TPB UNU Yogyakarta","Maguwo Sambilegi","07.15","3A:TPB UNU Yogyakarta>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Maguwo Sambilegi",96.53,96.53,0
+"TPB UNU Yogyakarta","Maguwo Sambilegi","07.15","3A:TPB UNU Yogyakarta>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Maguwo Sambilegi",96.53,96.53,0
+"TPB Widya Wiwaha 1","TPB UNU Yogyakarta","11.15","3A:TPB Widya Wiwaha 1>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB UNU Yogyakarta",155.6,107.6,48
+"TPB Widya Wiwaha 1","TPB UNU Yogyakarta","11.15","3A:TPB Widya Wiwaha 1>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB UNU Yogyakarta",155.6,107.6,48
+"Halte Kosudgama","Hokben Jakal (Timur)","14.45","2A:Halte Kosudgama>Terminal Condong Catur | 3A:Terminal Condong Catur>Hokben Jakal (Timur)",42.25,42.25,0
+"Halte Kosudgama","Hokben Jakal (Timur)","14.45","2A:Halte Kosudgama>TPB RRU Manggung | 3A:TPB RRU Manggung>Hokben Jakal (Timur)",42.25,42.25,0
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Malioboro 3",39.26,23.23,16.03
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Malioboro 3",23.23,23.23,0
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Malioboro 3",39.26,23.23,16.03
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Malioboro 1 | 1A:Malioboro 1>Malioboro 3",34.23,23.23,11
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Malioboro 1 | 2A:Malioboro 1>Malioboro 3",39.26,23.23,16.03
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Malioboro 1 | 1A:Teras Malioboro 2>Malioboro 3",34.23,23.23,11
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Malioboro 2 | 1A:Malioboro 2>Malioboro 3",34.23,23.23,11
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Malioboro 2 | 2A:Malioboro 2>Malioboro 3",39.26,23.23,16.03
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>Malioboro 3",24.32,23.23,1.09
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Malioboro 3",180.32,23.23,157.09
+"Halte Cik Di Tiro","Malioboro 3","09.15","3A:Halte Cik Di Tiro>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Malioboro 3",180.32,23.23,157.09
+"Makam Sorogenen","Bandara Adisutjipto","09.15","1A:Makam Sorogenen>KR 2 | 1A:KR 1>Bandara Adisutjipto",125.83,48.83,77
+"Makam Sorogenen","Bandara Adisutjipto","09.15","1A:Makam Sorogenen>RS Bhayangkara | 1A:RS. Bhayangkara>Bandara Adisutjipto",158.83,48.83,110
+"Makam Sorogenen","Bandara Adisutjipto","09.15","1A:Makam Sorogenen>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Bandara Adisutjipto",169.83,48.83,121
+"Jl. Perintis Kemerdekaan","Mangkubumi 1","08.30","2A:Jl. Perintis Kemerdekaan>Bethesda | 1A:Bethesda>Mangkubumi 1",54.98,54.98,0
+"Jl. Perintis Kemerdekaan","Mangkubumi 1","08.30","2A:Jl. Perintis Kemerdekaan>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Mangkubumi 1",114.47,54.98,59.49
+"Halte RSI Hidayatullah","Halte Janti Utara","09.30","2A:Halte RSI Hidayatullah>Halte Gedong Kuning | 3A:Halte Gedong Kuning>Halte Janti Utara",35.2,35.2,0
+"Halte RSI Hidayatullah","Halte Janti Utara","09.30","2A:Halte RSI Hidayatullah>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>Halte Janti Utara",47.2,35.2,12
+"Halte RSI Hidayatullah","Halte Janti Utara","09.30","2A:Halte RSI Hidayatullah>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>Halte Janti Utara",47.2,35.2,12
+"Halte RSI Hidayatullah","Halte Janti Utara","09.30","2A:Halte RSI Hidayatullah>Kridosono | 1A:Kridosono>Halte Janti Utara",76.42,35.2,41.22
+"Halte RSI Hidayatullah","Halte Janti Utara","09.30","2A:Halte RSI Hidayatullah>Bethesda | 1A:Bethesda>Halte Janti Utara",109.42,35.2,74.22
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Mangkubumi 1 | 2A:Mangkubumi 1>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Mangkubumi 2 | 2A:Mangkubumi 2>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Malioboro 1 | 2A:Malioboro 1>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Teras Malioboro 2 | 2A:Malioboro 1>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Malioboro 2 | 2A:Malioboro 2>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Malioboro 3 | 2A:Malioboro 3>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Senopati 2 | 2A:Senopati 2>TPB Among Rogo Kota 2",110.39,110.39,0
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>TPB Among Rogo Kota 2",131.39,110.39,21
+"Jayakarta","TPB Among Rogo Kota 2","08.15","1A:Jayakarta>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>TPB Among Rogo Kota 2",131.39,110.39,21
+"Terminal Condong Catur","Mangkubumi 1","14.00","2A:Terminal Condong Catur>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Mangkubumi 1",57.47,57.47,0
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Selatan)>Manna Kampus",41.62,41.62,0
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Manna Kampus",63.62,41.62,22
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Kridosono | 1A:Kridosono>Manna Kampus",41.62,41.62,0
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Malioboro 1 | 1A:Malioboro 1>Manna Kampus",63.62,41.62,22
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Malioboro 1 | 1A:Teras Malioboro 2>Manna Kampus",74.62,41.62,33
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Malioboro 2 | 1A:Malioboro 2>Manna Kampus",63.62,41.62,22
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>Malioboro 3 | 1A:Malioboro 3>Manna Kampus",63.62,41.62,22
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Manna Kampus",103,41.62,61.39
+"Halte Cik Di Tiro","Manna Kampus","15.00","3A:Halte Cik Di Tiro>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Manna Kampus",103,41.62,61.39
+"Halte Prayan 2","Halte Terminal Giwangan","12.45","2A:Halte Prayan 2>TPB RRU Manggung | 3A:TPB RRU Manggung>Halte Terminal Giwangan",96.06,96.06,0
+"Halte Tegal Gendu 1","Jalan Mataram Hotel Akur","08.15","3A:Halte Tegal Gendu 1>Transmart Maguwo | 1A:Jayakarta>Jalan Mataram Hotel Akur",90.07,79.07,11
+"Halte Tegal Gendu 1","Jalan Mataram Hotel Akur","08.15","3A:Halte Tegal Gendu 1>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Jalan Mataram Hotel Akur",123.07,79.07,44
+"Halte Tegal Gendu 1","Jalan Mataram Hotel Akur","08.15","3A:Halte Tegal Gendu 1>Malioboro 1 | 1A:Malioboro 1>Jalan Mataram Hotel Akur",123.07,79.07,44
+"Halte Tegal Gendu 1","Jalan Mataram Hotel Akur","08.15","3A:Halte Tegal Gendu 1>Malioboro 1 | 1A:Teras Malioboro 2>Jalan Mataram Hotel Akur",123.07,79.07,44
+"Ambarrukmo Plaza 2","Halte GIK UGM","12.15","1A:Ambarrukmo Plaza 2>Manna Kampus | 3A:Manna Kampus>Halte GIK UGM",74.79,50.79,24
+"Ambarrukmo Plaza 2","Halte GIK UGM","12.15","1A:Ambarrukmo Plaza 2>Halte Janti Utara | 3A:Halte Janti Utara>Halte GIK UGM",74.79,50.79,24
+"Ambarrukmo Plaza 2","Halte GIK UGM","12.15","1A:Ambarrukmo Plaza 2>Transmart Maguwo | 3A:Transmart Maguwo>Halte GIK UGM",74.79,50.79,24
+"Ambarrukmo Plaza 2","Halte GIK UGM","12.15","1A:Ambarrukmo Plaza 2>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Halte GIK UGM",74.79,50.79,24
+"Ambarrukmo Plaza 2","Halte GIK UGM","12.15","1A:Ambarrukmo Plaza 2>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Halte GIK UGM",74.79,50.79,24
+"Ambarrukmo Plaza 2","Halte GIK UGM","12.15","1A:Ambarrukmo Plaza 2>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Halte GIK UGM",74.79,50.79,24
+"Maguwo Sambilegi","Malioboro 2","07.15","1A:Maguwo Sambilegi>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Malioboro 2",93.78,69.78,24
+"Maguwo Sambilegi","Malioboro 2","07.15","1A:Maguwo Sambilegi>KR 2 | 1A:KR 1>Malioboro 2",96.69,69.78,26.91
+"Maguwo Sambilegi","Malioboro 2","07.15","1A:Maguwo Sambilegi>RS Bhayangkara | 1A:RS. Bhayangkara>Malioboro 2",129.69,69.78,59.91
+"Maguwo Sambilegi","Malioboro 2","07.15","1A:Maguwo Sambilegi>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Malioboro 2",140.69,69.78,70.91
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Malioboro 2",72.72,69.78,2.94
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Malioboro 2",74.69,69.78,4.91
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Malioboro 2",72.72,69.78,2.94
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Malioboro 1 | 1A:Malioboro 1>Malioboro 2",74.69,69.78,4.91
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Malioboro 1 | 2A:Malioboro 1>Malioboro 2",72.72,69.78,2.94
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Malioboro 1 | 1A:Teras Malioboro 2>Malioboro 2",74.69,69.78,4.91
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>Malioboro 2",69.78,69.78,0
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Malioboro 2",225.78,69.78,156
+"Maguwo Sambilegi","Malioboro 2","07.15","3A:Maguwo Sambilegi>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Malioboro 2",225.78,69.78,156
+"TPB Sorogenen (Wirosaban)","Halte RRU Instiper 2","18.30","3A:TPB Sorogenen (Wirosaban)>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Halte RRU Instiper 2",71.82,71.82,0
+"TPB Sorogenen (Wirosaban)","Halte RRU Instiper 2","18.30","3A:TPB Sorogenen (Wirosaban)>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Halte RRU Instiper 2",71.82,71.82,0
+"Halte Ngeksigondo (Diklat PU)","RS Bhayangkara","10.15","2A:Halte Ngeksigondo (Diklat PU)>Kridosono | 1A:Kridosono>RS Bhayangkara",109.43,76.13,33.3
+"Halte Ngeksigondo (Diklat PU)","RS Bhayangkara","10.15","2A:Halte Ngeksigondo (Diklat PU)>Bethesda | 1A:Bethesda>RS Bhayangkara",142.43,76.13,66.3
+"Halte Gembira Loka","Halte Gedong Kuning","10.45","2A:Halte Gembira Loka>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Halte Gedong Kuning",149.04,107.04,42
+"TPB Blok O","Halte Graha Asus Jakal","14.00","3A:TPB Blok O>Halte Graha Asus Jakal",65.93,65.93,0
+"TPB Blok O","Halte Graha Asus Jakal","14.00","3A:TPB Blok O>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Halte Graha Asus Jakal",221.93,65.93,156
+"TPB Blok O","Halte Graha Asus Jakal","14.00","3A:TPB Blok O>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Halte Graha Asus Jakal",221.93,65.93,156
+"Pasar Kalasan","Jalan Mataram Hotel Akur","08.00","1A:Pasar Kalasan>RS Bhayangkara | 1A:RS. Bhayangkara>Jalan Mataram Hotel Akur",94.07,83.07,11
+"Pasar Kalasan","Jalan Mataram Hotel Akur","08.00","1A:Pasar Kalasan>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Jalan Mataram Hotel Akur",105.07,83.07,22
+"KPPN (Jl. Cendana)","De Britto","17.45","2A:KPPN (Jl. Cendana)>Kridosono | 1A:Kridosono>De Britto",31.7,31.7,0
+"KPPN (Jl. Cendana)","De Britto","17.45","2A:KPPN (Jl. Cendana)>Bethesda | 1A:Bethesda>De Britto",64.7,31.7,33
+"TPB Pasar Giwangan 2","Gedung Wanita","10.15","3A:TPB Pasar Giwangan 2>Transmart Maguwo | 1A:Jayakarta>Gedung Wanita",68.18,68.18,0
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Bethesda | 2A:Bethesda>Halte RS dr. Yap",23.42,23.42,0
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Mangkubumi 1 | 2A:Mangkubumi 1>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Mangkubumi 2 | 2A:Mangkubumi 2>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Malioboro 1 | 2A:Malioboro 1>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Teras Malioboro 2 | 2A:Malioboro 1>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Malioboro 2 | 2A:Malioboro 2>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Malioboro 3 | 2A:Malioboro 3>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Senopati 2 | 2A:Senopati 2>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Halte RS dr. Yap",128.42,23.42,105
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Halte RS dr. Yap",149.42,23.42,126
+"Halte Janti Selatan","Halte RS dr. Yap","08.15","1A:Halte Janti Selatan>Kridosono | 2A:Kridosono>Halte RS dr. Yap",65.42,23.42,42
+"Progo","TPB Jogjatronik","14.45","1A:Progo>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>TPB Jogjatronik",28.57,28.57,0
+"Progo","TPB Jogjatronik","14.45","1A:Progo>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>TPB Jogjatronik",28.57,28.57,0
+"Mangkubumi 1","BPD Kalasan","16.00","1A:Mangkubumi 1>RS Bhayangkara | 1A:RS. Bhayangkara>BPD Kalasan",104.47,67.33,37.13
+"Mangkubumi 1","BPD Kalasan","16.00","1A:Mangkubumi 1>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>BPD Kalasan",115.47,67.33,48.13
+"Ambarrukmo Plaza 1","Gedung Wanita","17.30","1A:Ambarrukmo Plaza 1>Gedung Wanita",7.18,7.18,0
+"Ambarrukmo Plaza 1","Gedung Wanita","17.30","1A:Ambarrukmo Plaza 1>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Gedung Wanita",73.18,7.18,66
+"Ambarrukmo Plaza 1","Gedung Wanita","17.30","1A:Ambarrukmo Plaza 1>Transmart Maguwo | 1A:Jayakarta>Gedung Wanita",95.18,7.18,88
+"Ambarrukmo Plaza 1","Gedung Wanita","17.30","1A:Ambarrukmo Plaza 1>KR 2 | 1A:KR 1>Gedung Wanita",128.18,7.18,121
+"Ambarrukmo Plaza 1","Gedung Wanita","17.30","1A:Ambarrukmo Plaza 1>RS Bhayangkara | 1A:RS. Bhayangkara>Gedung Wanita",161.18,7.18,154
+"Ambarrukmo Plaza 1","Gedung Wanita","17.30","1A:Ambarrukmo Plaza 1>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Gedung Wanita",172.18,7.18,165
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Mangkubumi 2 | 2A:Mangkubumi 2>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Malioboro 1 | 2A:Malioboro 1>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Teras Malioboro 2 | 2A:Malioboro 1>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Malioboro 2 | 2A:Malioboro 2>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Malioboro 3 | 2A:Malioboro 3>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Senopati 2 | 2A:Senopati 2>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Bethesda",120.45,36.45,84
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Bethesda",120.45,36.45,84
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Kridosono | 2A:Kridosono>Bethesda",36.45,36.45,0
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>De Britto | 1A:Gedung Wanita>Bethesda",54,36.45,17.55
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Bethesda",65,36.45,28.55
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Transmart Maguwo | 1A:Jayakarta>Bethesda",87,36.45,50.55
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>KR 2 | 1A:KR 1>Bethesda",120,36.45,83.55
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>RS Bhayangkara | 1A:RS. Bhayangkara>Bethesda",153,36.45,116.55
+"Mangkubumi 1","Bethesda","18.30","1A:Mangkubumi 1>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Bethesda",164,36.45,127.55
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Bethesda",120.45,36.45,84
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>TPB Gambiran 2 | 2A:Jl. Perintis Kemerdekaan>Bethesda",99.45,36.45,63
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>Bethesda",120.45,36.45,84
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>Bethesda",120.45,36.45,84
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>Bethesda",120.45,36.45,84
+"Mangkubumi 1","Bethesda","18.30","2A:Mangkubumi 1>Bethesda",99.45,36.45,63
+"Ambarrukmo Plaza 1","Hyundai","07.00","1A:Ambarrukmo Plaza 1>KR 2 | 1A:KR 1>Hyundai",113.59,69.59,44
+"Ambarrukmo Plaza 1","Hyundai","07.00","1A:Ambarrukmo Plaza 1>RS Bhayangkara | 1A:RS. Bhayangkara>Hyundai",146.59,69.59,77
+"Ambarrukmo Plaza 1","Hyundai","07.00","1A:Ambarrukmo Plaza 1>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Hyundai",157.59,69.59,88
+"KHA Dahlan 1","Atmosukarto","15.15","3A:KHA Dahlan 1>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Atmosukarto",79.07,79.07,0
+"KR 2","Sudirman Bumiputera","16.00","1A:KR 2>RS Bhayangkara | 1A:RS. Bhayangkara>Sudirman Bumiputera",87.13,54.13,33
+"KR 2","Sudirman Bumiputera","16.00","1A:KR 2>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Sudirman Bumiputera",98.13,54.13,44
+"TPB Jl. Mayjen Sutoyo (Plengkung Gading)","Halte RSI Hidayatullah","17.30","3A:TPB Jl. Mayjen Sutoyo (Plengkung Gading)>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Halte RSI Hidayatullah",27.47,27.47,0
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>Terminal Condong Catur",102.95,81.95,21
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>Halte Gedong Kuning | 3A:Halte Gedong Kuning>Terminal Condong Catur",86.23,81.95,4.28
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>Terminal Condong Catur",86.23,81.95,4.28
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>Terminal Condong Catur",86.23,81.95,4.28
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>Terminal Condong Catur",102.95,81.95,21
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>Terminal Condong Catur",102.95,81.95,21
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>Terminal Condong Catur",81.95,81.95,0
+"Halte Ngeksigondo (Diklat PU)","Terminal Condong Catur","12.30","2A:Halte Ngeksigondo (Diklat PU)>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Terminal Condong Catur",228.95,81.95,147
+"TPB MT Haryono 1 (Jokteng Kulon)","Halte Gembira Loka","17.45","3A:TPB MT Haryono 1 (Jokteng Kulon)>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Halte Gembira Loka",55.91,55.91,0
+"Terminal Ngabean","Halte Kosudgama","18.00","3A:Terminal Ngabean>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Halte Kosudgama",93.39,93.39,0
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Terminal Condong Catur | 2A:Terminal Condong Catur>TPB PDAM Monjali",44.01,44.01,0
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>TPB RRU Manggung | 2A:TPB RRU Manggung>TPB PDAM Monjali",44.01,44.01,0
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>TPB Panti Rapih | 2A:TPB SMPN 1 Yogyakarta>TPB PDAM Monjali",65.01,44.01,21
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Halte Cik Di Tiro | 2A:Halte RS dr. Yap>TPB PDAM Monjali",86.01,44.01,42
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>TPB PDAM Monjali",170.01,44.01,126
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>TPB PDAM Monjali",170.01,44.01,126
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Kridosono | 2A:Kridosono>TPB PDAM Monjali",107.01,44.01,63
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Malioboro 1 | 2A:Malioboro 1>TPB PDAM Monjali",170.01,44.01,126
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Malioboro 2 | 2A:Malioboro 2>TPB PDAM Monjali",170.01,44.01,126
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Malioboro 3 | 2A:Malioboro 3>TPB PDAM Monjali",170.01,44.01,126
+"Halte Pakuwon Mall Jogja","TPB PDAM Monjali","13.45","3A:Halte Pakuwon Mall Jogja>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>TPB PDAM Monjali",170.01,44.01,126
+"Halte Gembira Loka","Kantor Wilayah DJPb","09.45","2A:Halte Gembira Loka>Kridosono | 1A:Kridosono>Kantor Wilayah DJPb",67.74,67.74,0
+"Halte Gembira Loka","Kantor Wilayah DJPb","09.45","2A:Halte Gembira Loka>Bethesda | 1A:Bethesda>Kantor Wilayah DJPb",100.74,67.74,33
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>TPB Widya Wiwaha 1",156.94,84.94,72
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>TPB Widya Wiwaha 1",156.94,84.94,72
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>Kridosono | 3A:Kridosono>TPB Widya Wiwaha 1",84.94,84.94,0
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>Halte RS dr. Yap | 3A:Halte Cik Di Tiro>TPB Widya Wiwaha 1",108.94,84.94,24
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>TPB SMPN 1 Yogyakarta | 3A:TPB Panti Rapih>TPB Widya Wiwaha 1",108.94,84.94,24
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>Terminal Condong Catur | 3A:Terminal Condong Catur>TPB Widya Wiwaha 1",144.94,84.94,60
+"TPB SMP 9 Basen","TPB Widya Wiwaha 1","06.45","2A:TPB SMP 9 Basen>TPB RRU Manggung | 3A:TPB RRU Manggung>TPB Widya Wiwaha 1",156.94,84.94,72
+"TPB Pasar Giwangan 1","Eks STIE Kerjasama","16.45","3A:TPB Pasar Giwangan 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Eks STIE Kerjasama",154.09,112.09,42
+"TPB Pasar Giwangan 1","Eks STIE Kerjasama","16.45","3A:TPB Pasar Giwangan 1>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Eks STIE Kerjasama",154.09,112.09,42
+"TPB Pasar Giwangan 1","Eks STIE Kerjasama","16.45","3A:TPB Pasar Giwangan 1>Malioboro 1 | 2A:Malioboro 1>Eks STIE Kerjasama",154.09,112.09,42
+"TPB Pasar Giwangan 1","Eks STIE Kerjasama","16.45","3A:TPB Pasar Giwangan 1>Malioboro 2 | 2A:Malioboro 2>Eks STIE Kerjasama",154.09,112.09,42
+"TPB Pasar Giwangan 1","Eks STIE Kerjasama","16.45","3A:TPB Pasar Giwangan 1>Malioboro 3 | 2A:Malioboro 3>Eks STIE Kerjasama",154.09,112.09,42
+"TPB Pasar Giwangan 1","Eks STIE Kerjasama","16.45","3A:TPB Pasar Giwangan 1>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Eks STIE Kerjasama",154.09,112.09,42
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Terminal Condong Catur | 2A:Terminal Condong Catur>Halte Prayan 2",62.05,62.05,0
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>TPB Panti Rapih | 2A:TPB SMPN 1 Yogyakarta>Halte Prayan 2",104.05,62.05,42
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Halte Cik Di Tiro | 2A:Halte RS dr. Yap>Halte Prayan 2",125.05,62.05,63
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Halte Prayan 2",209.05,62.05,147
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Halte Prayan 2",209.05,62.05,147
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Kridosono | 2A:Kridosono>Halte Prayan 2",125.05,62.05,63
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Malioboro 1 | 2A:Malioboro 1>Halte Prayan 2",209.05,62.05,147
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Malioboro 2 | 2A:Malioboro 2>Halte Prayan 2",209.05,62.05,147
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Malioboro 3 | 2A:Malioboro 3>Halte Prayan 2",209.05,62.05,147
+"TPB Blok O","Halte Prayan 2","15.00","3A:TPB Blok O>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Halte Prayan 2",209.05,62.05,147
+"Halte Ngeksigondo (Diklat PU)","TPB PDAM Monjali","09.15","2A:Halte Ngeksigondo (Diklat PU)>Jl. Perintis Kemerdekaan | 2A:TPB Gambiran 2>TPB PDAM Monjali",104.01,83.01,21
+"Halte Ngeksigondo (Diklat PU)","TPB PDAM Monjali","09.15","2A:Halte Ngeksigondo (Diklat PU)>TPB Among Rogo Kota 2 | 2A:Halte TJ Kenari 1>TPB PDAM Monjali",104.01,83.01,21
+"Halte Ngeksigondo (Diklat PU)","TPB PDAM Monjali","09.15","2A:Halte Ngeksigondo (Diklat PU)>Halte TJ Kenari 1 | 2A:TPB Among Rogo Kota 2>TPB PDAM Monjali",104.01,83.01,21
+"Halte Ngeksigondo (Diklat PU)","TPB PDAM Monjali","09.15","2A:Halte Ngeksigondo (Diklat PU)>TPB PDAM Monjali",83.01,83.01,0
+"Halte Ngeksigondo (Diklat PU)","TPB PDAM Monjali","09.15","2A:Halte Ngeksigondo (Diklat PU)>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>TPB PDAM Monjali",230.01,83.01,147
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>De Britto | 1A:Gedung Wanita>Malioboro 1",37.27,7.37,29.9
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Malioboro 1",48.27,7.37,40.9
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Manna Kampus | 3A:Manna Kampus>Malioboro 1",103.37,7.37,96
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Halte Janti Utara | 3A:Halte Janti Utara>Malioboro 1",103.37,7.37,96
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Transmart Maguwo | 3A:Transmart Maguwo>Malioboro 1",103.37,7.37,96
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Transmart Maguwo | 1A:Jayakarta>Malioboro 1",70.27,7.37,62.9
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Malioboro 1",103.37,7.37,96
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Malioboro 1",103.37,7.37,96
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Malioboro 1",103.37,7.37,96
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>KR 2 | 1A:KR 1>Malioboro 1",103.27,7.37,95.9
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>RS Bhayangkara | 1A:RS. Bhayangkara>Malioboro 1",136.27,7.37,128.9
+"Kridosono","Malioboro 1","18.15","1A:Kridosono>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Malioboro 1",147.27,7.37,139.9
+"Kridosono","Malioboro 1","18.15","2A:Kridosono>Bethesda | 1A:Bethesda>Malioboro 1",26.27,7.37,18.9
+"Kridosono","Malioboro 1","18.15","2A:Kridosono>Halte RS dr. Yap | 3A:Halte Cik Di Tiro>Malioboro 1",31.37,7.37,24
+"Kridosono","Malioboro 1","18.15","2A:Kridosono>TPB SMPN 1 Yogyakarta | 3A:TPB Panti Rapih>Malioboro 1",43.37,7.37,36
+"Kridosono","Malioboro 1","18.15","2A:Kridosono>Terminal Condong Catur | 3A:Terminal Condong Catur>Malioboro 1",79.37,7.37,72
+"Kridosono","Malioboro 1","18.15","2A:Kridosono>TPB RRU Manggung | 3A:TPB RRU Manggung>Malioboro 1",79.37,7.37,72
+"Kridosono","Malioboro 1","18.15","2A:Kridosono>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Malioboro 1",82.31,7.37,74.94
+"Kridosono","Malioboro 1","18.15","3A:Kridosono>Malioboro 1",7.37,7.37,0
+"Kridosono","Malioboro 1","18.15","3A:Kridosono>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Malioboro 1",163.37,7.37,156
+"Kridosono","Malioboro 1","18.15","3A:Kridosono>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Malioboro 1",163.37,7.37,156
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Kridosono | 3A:Kridosono>Malioboro 2",21.78,9.72,12.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>De Britto | 1A:Gedung Wanita>Malioboro 2",50.69,9.72,40.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Ambarrukmo Plaza 2 | 1A:Ambarrukmo Plaza 1>Malioboro 2",61.69,9.72,51.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Manna Kampus | 3A:Manna Kampus>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Halte Janti Utara | 3A:Halte Janti Utara>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Transmart Maguwo | 3A:Transmart Maguwo>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Transmart Maguwo | 1A:Jayakarta>Malioboro 2",83.69,9.72,73.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>KR 2 | 1A:KR 1>Malioboro 2",116.69,9.72,106.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>RS Bhayangkara | 1A:RS. Bhayangkara>Malioboro 2",149.69,9.72,139.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","1A:Eks Menara Kopi (Selatan)>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Malioboro 2",160.69,9.72,150.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Malioboro 1 | 1A:Malioboro 1>Malioboro 2",17.69,9.72,7.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Malioboro 1 | 3A:Malioboro 1>Malioboro 2",9.78,9.72,0.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Malioboro 1 | 1A:Teras Malioboro 2>Malioboro 2",17.69,9.72,7.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Malioboro 2",9.72,9.72,0
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Halte Gedong Kuning | 3A:Halte Gedong Kuning>Malioboro 2",153.78,9.72,144.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>TPB Pilar 1 Gedong Kuning Kota | 3A:TPB Pilar 1 Gedong Kuning Kota>Malioboro 2",153.78,9.72,144.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>Malioboro 2",153.78,9.72,144.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Kridosono | 3A:Kridosono>Malioboro 2",93.78,9.72,84.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Bethesda | 1A:Bethesda>Malioboro 2",105.69,9.72,95.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Halte RS dr. Yap | 3A:Halte Cik Di Tiro>Malioboro 2",105.78,9.72,96.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>TPB SMPN 1 Yogyakarta | 3A:TPB Panti Rapih>Malioboro 2",117.78,9.72,108.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Terminal Condong Catur | 3A:Terminal Condong Catur>Malioboro 2",153.78,9.72,144.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>TPB RRU Manggung | 3A:TPB RRU Manggung>Malioboro 2",153.78,9.72,144.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","2A:Eks Menara Kopi (Selatan)>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Malioboro 2",156.72,9.72,147
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","3A:Eks Menara Kopi (Selatan)>Malioboro 1 | 1A:Malioboro 1>Malioboro 2",28.69,9.72,18.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","3A:Eks Menara Kopi (Selatan)>Malioboro 1 | 2A:Malioboro 1>Malioboro 2",30.72,9.72,21
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","3A:Eks Menara Kopi (Selatan)>Malioboro 1 | 1A:Teras Malioboro 2>Malioboro 2",28.69,9.72,18.97
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","3A:Eks Menara Kopi (Selatan)>Malioboro 2",21.78,9.72,12.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","3A:Eks Menara Kopi (Selatan)>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Malioboro 2",177.78,9.72,168.06
+"Eks Menara Kopi (Selatan)","Malioboro 2","14.15","3A:Eks Menara Kopi (Selatan)>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Malioboro 2",177.78,9.72,168.06
+"Maguwo Sambilegi","TPB UNU Yogyakarta","09.30","1A:Maguwo Sambilegi>Bandara Adisutjipto | 3A:Bandara Adisutjipto>TPB UNU Yogyakarta",104.6,104.6,0
+"Maguwo Sambilegi","TPB UNU Yogyakarta","09.30","3A:Maguwo Sambilegi>TPB UNU Yogyakarta",104.6,104.6,0
+"Maguwo Sambilegi","TPB UNU Yogyakarta","09.30","3A:Maguwo Sambilegi>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB UNU Yogyakarta",260.6,104.6,156
+"Maguwo Sambilegi","TPB UNU Yogyakarta","09.30","3A:Maguwo Sambilegi>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>TPB UNU Yogyakarta",260.6,104.6,156
+"Halte RRU Instiper 2","Eks STIE Kerjasama","09.45","3A:Halte RRU Instiper 2>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Eks STIE Kerjasama",91.09,91.09,0
+"Halte RRU Instiper 2","Eks STIE Kerjasama","09.45","3A:Halte RRU Instiper 2>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Eks STIE Kerjasama",91.09,91.09,0
+"Halte RRU Instiper 2","Eks STIE Kerjasama","09.45","3A:Halte RRU Instiper 2>Malioboro 1 | 2A:Malioboro 1>Eks STIE Kerjasama",91.09,91.09,0
+"Halte RRU Instiper 2","Eks STIE Kerjasama","09.45","3A:Halte RRU Instiper 2>Malioboro 2 | 2A:Malioboro 2>Eks STIE Kerjasama",91.09,91.09,0
+"Halte RRU Instiper 2","Eks STIE Kerjasama","09.45","3A:Halte RRU Instiper 2>Malioboro 3 | 2A:Malioboro 3>Eks STIE Kerjasama",91.09,91.09,0
+"Halte RRU Instiper 2","Eks STIE Kerjasama","09.45","3A:Halte RRU Instiper 2>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Eks STIE Kerjasama",112.09,91.09,21
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>TPB Panti Rapih | 2A:TPB SMPN 1 Yogyakarta>Halte TJ UNY Gejayan",75.48,54.48,21
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Halte Cik Di Tiro | 2A:Halte RS dr. Yap>Halte TJ UNY Gejayan",75.48,54.48,21
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Halte TJ UNY Gejayan",159.48,54.48,105
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Halte TJ UNY Gejayan",159.48,54.48,105
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Kridosono | 2A:Kridosono>Halte TJ UNY Gejayan",96.48,54.48,42
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Malioboro 1 | 2A:Malioboro 1>Halte TJ UNY Gejayan",180.48,54.48,126
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Malioboro 2 | 2A:Malioboro 2>Halte TJ UNY Gejayan",180.48,54.48,126
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Malioboro 3 | 2A:Malioboro 3>Halte TJ UNY Gejayan",180.48,54.48,126
+"Transmart Maguwo","Halte TJ UNY Gejayan","11.45","3A:Transmart Maguwo>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Halte TJ UNY Gejayan",180.48,54.48,126
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Bethesda",111.45,48.45,63
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Bethesda",111.45,48.45,63
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Kridosono | 2A:Kridosono>Bethesda",48.45,48.45,0
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Malioboro 1 | 2A:Malioboro 1>Bethesda",111.45,48.45,63
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Malioboro 2 | 2A:Malioboro 2>Bethesda",111.45,48.45,63
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Malioboro 3 | 2A:Malioboro 3>Bethesda",111.45,48.45,63
+"Hokben Jakal (Timur)","Bethesda","17.15","3A:Hokben Jakal (Timur)>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Bethesda",132.45,48.45,84
+"Halte Terminal Giwangan","Eks STIE Kerjasama","11.30","3A:Halte Terminal Giwangan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Eks STIE Kerjasama",133.09,91.09,42
+"Halte Terminal Giwangan","Eks STIE Kerjasama","11.30","3A:Halte Terminal Giwangan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Eks STIE Kerjasama",133.09,91.09,42
+"Halte Terminal Giwangan","Eks STIE Kerjasama","11.30","3A:Halte Terminal Giwangan>Malioboro 1 | 2A:Malioboro 1>Eks STIE Kerjasama",154.09,91.09,63
+"Halte Terminal Giwangan","Eks STIE Kerjasama","11.30","3A:Halte Terminal Giwangan>Malioboro 2 | 2A:Malioboro 2>Eks STIE Kerjasama",154.09,91.09,63
+"Halte Terminal Giwangan","Eks STIE Kerjasama","11.30","3A:Halte Terminal Giwangan>Malioboro 3 | 2A:Malioboro 3>Eks STIE Kerjasama",154.09,91.09,63
+"Halte Terminal Giwangan","Eks STIE Kerjasama","11.30","3A:Halte Terminal Giwangan>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Eks STIE Kerjasama",154.09,91.09,63
+"YKPN","Terminal Condong Catur","14.45","1A:YKPN>Manna Kampus | 3A:Manna Kampus>Terminal Condong Catur",71.23,51.95,19.28
+"YKPN","Terminal Condong Catur","14.45","1A:YKPN>Halte Janti Utara | 3A:Halte Janti Utara>Terminal Condong Catur",71.23,51.95,19.28
+"YKPN","Terminal Condong Catur","14.45","1A:YKPN>Transmart Maguwo | 3A:Transmart Maguwo>Terminal Condong Catur",71.23,51.95,19.28
+"YKPN","Terminal Condong Catur","14.45","1A:YKPN>Kantor Wilayah DJPb | 3A:Kantor Wilayah DJPb>Terminal Condong Catur",71.23,51.95,19.28
+"YKPN","Terminal Condong Catur","14.45","1A:YKPN>Maguwo Sambilegi | 3A:Maguwo Sambilegi>Terminal Condong Catur",71.23,51.95,19.28
+"YKPN","Terminal Condong Catur","14.45","1A:YKPN>Bandara Adisutjipto | 3A:Bandara Adisutjipto>Terminal Condong Catur",71.23,51.95,19.28
+"Eks Menara Kopi (Utara)","Hyundai","12.30","1A:Eks Menara Kopi (Utara)>KR 2 | 1A:KR 1>Hyundai",91.59,69.59,22
+"Eks Menara Kopi (Utara)","Hyundai","12.30","1A:Eks Menara Kopi (Utara)>RS Bhayangkara | 1A:RS. Bhayangkara>Hyundai",124.59,69.59,55
+"Eks Menara Kopi (Utara)","Hyundai","12.30","1A:Eks Menara Kopi (Utara)>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Hyundai",135.59,69.59,66
+"Tamansari","KHA Dahlan 1","07.30","3A:Tamansari>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>KHA Dahlan 1",155.97,95.97,60
+"Tamansari","KHA Dahlan 1","07.30","3A:Tamansari>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>KHA Dahlan 1",155.97,95.97,60
+"RS Bhayangkara","Jalan Solo Kalasan","10.15","1A:RS Bhayangkara>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Jalan Solo Kalasan",173.38,6.39,166.99
+"Eks STIE Kerjasama","RS Bhayangkara","18.00","2A:Eks STIE Kerjasama>Kridosono | 1A:Kridosono>RS Bhayangkara",128.43,95.13,33.3
+"Eks STIE Kerjasama","RS Bhayangkara","18.00","2A:Eks STIE Kerjasama>Bethesda | 1A:Bethesda>RS Bhayangkara",161.43,95.13,66.3
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Mangkubumi 1 | 2A:Mangkubumi 1>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Mangkubumi 2 | 2A:Mangkubumi 2>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Utara)>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Eks Menara Kopi (Utara) | 2A:Eks Menara Kopi (Selatan)>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Malioboro 1 | 2A:Malioboro 1>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Teras Malioboro 2 | 2A:Malioboro 1>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Malioboro 2 | 2A:Malioboro 2>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Malioboro 3 | 2A:Malioboro 3>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Senopati 2 | 2A:Senopati 2>UKDW",142.64,79.64,63
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>UKDW",163.64,79.64,84
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>UKDW",163.64,79.64,84
+"BPD Kalasan","UKDW","07.15","1A:BPD Kalasan>Kridosono | 2A:Kridosono>UKDW",100.64,79.64,21
+"Transmart Maguwo","Mangkubumi 2","11.00","1A:Transmart Maguwo>KR 2 | 1A:KR 1>Mangkubumi 2",71.76,38.76,33
+"Transmart Maguwo","Mangkubumi 2","11.00","1A:Transmart Maguwo>RS Bhayangkara | 1A:RS. Bhayangkara>Mangkubumi 2",104.76,38.76,66
+"Transmart Maguwo","Mangkubumi 2","11.00","1A:Transmart Maguwo>Edotel Kalasan 1 | 1A:Edotel Kalasan 2>Mangkubumi 2",115.76,38.76,77
+"Jalan Mataram Hotel Akur","Halte TJ Kenari 1","17.00","1A:Jalan Mataram Hotel Akur>Malioboro 2 | 2A:Malioboro 2>Halte TJ Kenari 1",69.69,69.69,0
+"Jalan Mataram Hotel Akur","Halte TJ Kenari 1","17.00","1A:Jalan Mataram Hotel Akur>Malioboro 3 | 2A:Malioboro 3>Halte TJ Kenari 1",69.69,69.69,0
+"Jalan Mataram Hotel Akur","Halte TJ Kenari 1","17.00","1A:Jalan Mataram Hotel Akur>Senopati 2 | 2A:Senopati 2>Halte TJ Kenari 1",69.69,69.69,0
+"Jalan Mataram Hotel Akur","Halte TJ Kenari 1","17.00","1A:Jalan Mataram Hotel Akur>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Halte TJ Kenari 1",90.69,69.69,21
+"Jalan Mataram Hotel Akur","Halte TJ Kenari 1","17.00","1A:Jalan Mataram Hotel Akur>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Halte TJ Kenari 1",90.69,69.69,21
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Selatan)>Manna Kampus",47.62,47.62,0
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Manna Kampus",58.62,47.62,11
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Kridosono | 1A:Kridosono>Manna Kampus",47.62,47.62,0
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Malioboro 1 | 1A:Malioboro 1>Manna Kampus",69.62,47.62,22
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Malioboro 1 | 1A:Teras Malioboro 2>Manna Kampus",69.62,47.62,22
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Malioboro 2 | 1A:Malioboro 2>Manna Kampus",69.62,47.62,22
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>Malioboro 3 | 1A:Malioboro 3>Manna Kampus",69.62,47.62,22
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Manna Kampus",103,47.62,55.39
+"Halte GIK UGM","Manna Kampus","16.00","3A:Halte GIK UGM>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Manna Kampus",103,47.62,55.39
+"Halte TJ UNY Gejayan","Mangkubumi 1","09.45","2A:Halte TJ UNY Gejayan>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Mangkubumi 1",60.47,60.47,0
+"Halte Kosudgama","Halte Jl. Colombo (UNY)","11.15","2A:Halte Kosudgama>Halte Jl. Colombo (UNY)",19.42,19.42,0
+"Halte Kosudgama","Halte Jl. Colombo (UNY)","11.15","2A:Halte Kosudgama>Halte RRU Monjali 2 | 2A:Halte RRU Monjali 1>Halte Jl. Colombo (UNY)",166.42,19.42,147
+"TPB Pilar 1 Gedong Kuning Kota","Halte Pakuwon Mall Jogja","17.45","2A:TPB Pilar 1 Gedong Kuning Kota>TPB Banguntapan 1 Gedong Kuning | 3A:TPB Banguntapan 1 Gedong Kuning>Halte Pakuwon Mall Jogja",69.01,57.01,12
+"TPB Pilar 1 Gedong Kuning Kota","Halte Pakuwon Mall Jogja","17.45","3A:TPB Pilar 1 Gedong Kuning Kota>Halte Pakuwon Mall Jogja",57.01,57.01,0
+"TPB Pilar 1 Gedong Kuning Kota","Halte Pakuwon Mall Jogja","17.45","3A:TPB Pilar 1 Gedong Kuning Kota>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>Halte Pakuwon Mall Jogja",213.01,57.01,156
+"TPB Pilar 1 Gedong Kuning Kota","Halte Pakuwon Mall Jogja","17.45","3A:TPB Pilar 1 Gedong Kuning Kota>TPB Gudang SGM 2 | 3A:Halte Tegal Gendu 1>Halte Pakuwon Mall Jogja",213.01,57.01,156
+"Halte RRU TJ (UPN)","Atmosukarto","14.30","3A:Halte RRU TJ (UPN)>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Selatan)>Atmosukarto",124.07,124.07,0
+"Halte RRU TJ (UPN)","Atmosukarto","14.30","3A:Halte RRU TJ (UPN)>Eks Menara Kopi (Selatan) | 2A:Eks Menara Kopi (Utara)>Atmosukarto",124.07,124.07,0
+"Halte RRU TJ (UPN)","Atmosukarto","14.30","3A:Halte RRU TJ (UPN)>Malioboro 1 | 2A:Malioboro 1>Atmosukarto",124.07,124.07,0
+"Halte RRU TJ (UPN)","Atmosukarto","14.30","3A:Halte RRU TJ (UPN)>Malioboro 2 | 2A:Malioboro 2>Atmosukarto",124.07,124.07,0
+"Halte RRU TJ (UPN)","Atmosukarto","14.30","3A:Halte RRU TJ (UPN)>Malioboro 3 | 2A:Malioboro 3>Atmosukarto",124.07,124.07,0
+"Halte RRU TJ (UPN)","Atmosukarto","14.30","3A:Halte RRU TJ (UPN)>Halte Kol.Sugiono 1 (Pujokusuman) | 2A:Halte Kol.Sugiono 1 (Pujokusuman)>Atmosukarto",145.07,124.07,21
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Halte Janti Utara | 1A:Halte Janti Utara>Pasar Kalasan",61.07,61.07,0
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Manna Kampus | 1A:Manna Kampus>Pasar Kalasan",72.07,61.07,11
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Transmart Maguwo | 1A:Transmart Maguwo>Pasar Kalasan",61.07,61.07,0
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Transmart Maguwo | 1A:Jayakarta>Pasar Kalasan",149.07,61.07,88
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Kantor Wilayah DJPb | 1A:Kantor Wilayah DJPb>Pasar Kalasan",61.07,61.07,0
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Maguwo Sambilegi | 1A:Maguwo Sambilegi>Pasar Kalasan",61.07,61.07,0
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Bandara Adisutjipto | 1A:Bandara Adisutjipto>Pasar Kalasan",61.07,61.07,0
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Selatan)>Pasar Kalasan",160.07,61.07,99
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Eks Menara Kopi (Selatan) | 1A:Eks Menara Kopi (Utara)>Pasar Kalasan",182.07,61.07,121
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Kridosono | 1A:Kridosono>Pasar Kalasan",160.07,61.07,99
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Malioboro 1 | 1A:Malioboro 1>Pasar Kalasan",182.07,61.07,121
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Malioboro 1 | 1A:Teras Malioboro 2>Pasar Kalasan",182.07,61.07,121
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Malioboro 2 | 1A:Malioboro 2>Pasar Kalasan",182.07,61.07,121
+"TPB SMA 5","Pasar Kalasan","11.00","3A:TPB SMA 5>Malioboro 3 | 1A:Malioboro 3>Pasar Kalasan",182.07,61.07,121

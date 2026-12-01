@@ -1,0 +1,6 @@
+kasus,misi,rute_pemain,skor,judul,pesan
+"same","Halte RRU Instiper 2 → TPB Sorogenen (Wirosaban) 15.15","3A:Halte RRU Instiper 2>TPB Sorogenen (Wirosaban)",100,"Sempurna! Sama dengan rute terbaik saya","89 menit. Untuk memastikannya, A* memeriksa 73 halte."
+"slower","Halte RRU Instiper 2 → TPB Sorogenen (Wirosaban) 15.15","3A:Halte RRU Instiper 2>TPB Gudang SGM | 3A:Halte Tegal Gendu 1>TPB Sorogenen (Wirosaban)",36,"Coba lagi: 156 menit lebih lama","Rutemu 245 menit, rute saya 89 menit. Bedanya di langkah 1: kamu turun di TPB Gudang SGM, saya turun di TPB Sorogenen (Wirosaban). Total menunggu: kamu ±6 menit, saya ±3 menit."
+"invalid","Halte RRU Instiper 2 → TPB Sorogenen (Wirosaban) 15.15","2A:Halte RRU Instiper 2>TPB Sorogenen (Wirosaban)","","Rutemu belum bisa dipakai","Jalur 2A tidak berhenti di Halte RRU Instiper 2. Halte RRU Instiper 2 dilewati jalur 3A."
+"equal","TPB SMA 5 → LPP 09.00","3A:TPB SMA 5>Transmart Maguwo | 1A:Jayakarta>LPP",100,"Beda rute, sama cepatnya","Rutemu 59 menit, sama dengan rute saya. Ada lebih dari satu rute terbaik; saya memilih salah satunya."
+"invalid_R1","Halte RRU Instiper 2 → TPB Sorogenen (Wirosaban) 21.00","3A:Halte RRU Instiper 2>TPB Sorogenen (Wirosaban)","","Rutemu belum bisa dipakai","Saat tiba di Halte RRU Instiper 2 (21.00), jalur 3A sudah tidak beroperasi (jam 05.30–20.30)."

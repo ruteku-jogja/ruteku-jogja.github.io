@@ -90,8 +90,8 @@
         <div class="od">
           <span class="od-rail" aria-hidden="true"><i class="od-a"></i><i class="od-line"></i><i class="od-b"></i></span>
           <div class="od-fields">
-            <div class="field"><label for="pFrom">Dari halte</label><input id="pFrom" list="halteList" placeholder="Ketik nama halte"></div>
-            <div class="field"><label for="pTo">Ke halte</label><input id="pTo" list="halteList" placeholder="Ketik nama halte"></div>
+            <div class="field"><label for="pFrom">Dari halte</label><input id="pFrom" placeholder="Ketik nama halte atau tempat"></div>
+            <div class="field"><label for="pTo">Ke halte</label><input id="pTo" placeholder="Ketik nama halte atau tempat"></div>
           </div>
           <button type="button" class="icon-btn" id="pSwap" aria-label="Tukar asal dan tujuan" title="Tukar asal dan tujuan">
             <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M7 3a1 1 0 0 1 .7.3l3.5 3.5a1 1 0 0 1-1.4 1.4L8 6.42V17a1 1 0 1 1-2 0V6.42L4.2 8.2a1 1 0 0 1-1.4-1.4l3.5-3.5A1 1 0 0 1 7 3Zm10 18a1 1 0 0 1-.7-.3l-3.5-3.5a1 1 0 0 1 1.4-1.4l1.8 1.78V7a1 1 0 1 1 2 0v10.58l1.8-1.79a1 1 0 0 1 1.4 1.42l-3.5 3.5a1 1 0 0 1-.7.29Z"/></svg>
@@ -109,7 +109,6 @@
           <label class="toggle"><input type="checkbox" id="pWheel"><span>Kursi roda</span></label>
         </div>
         <button type="submit" class="primary wide">Cari rute</button>
-        <datalist id="halteList"></datalist>
       </form>
       <form class="composer" id="composer" autocomplete="off">
         <button type="button" class="icon-btn ghost" id="btnGps" aria-label="Berangkat dari lokasi saya" title="Dari lokasi saya">

@@ -473,14 +473,99 @@
   }
   const thinkingEmpty = $('#thinking').innerHTML;
 
-  const dl = $('#halteList');
   const byName = {};
   Object.values(M.halte).filter((h) => refsAt(h.id).length).forEach((h) => {
     // nama sama bisa muncul di dua sisi jalan: pakai halte yang dilewati jalur terbanyak
     const k = h.name.toLowerCase();
     if (!byName[k] || refsAt(h.id).length > refsAt(byName[k]).length) byName[k] = h.id;
   });
-  Object.values(byName).map(H).sort((a, b) => a.name.localeCompare(b.name)).forEach((h) => { const o = document.createElement('option'); o.value = h.name; o.label = refsAt(h.id).join(', '); dl.appendChild(o); });
+  const halteSorted = Object.values(byName).map(H).sort((a, b) => a.name.localeCompare(b.name));
+
+  // daftar saran halte buatan sendiri (bukan <datalist>): nama halte jelas terbaca,
+  // jalur tampil sebagai badge kecil, dan pencarian hanya mencocokkan nama halte / nama tempat
+  const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const combo = document.createElement('ul');
+  combo.className = 'combo hidden'; combo.id = 'halteCombo'; combo.setAttribute('role', 'listbox');
+  document.body.appendChild(combo);
+  let comboInput = null, comboItems = [], comboActive = -1;
+  function comboSuggest(text) {
+    const q = norm(text);
+    if (!q) return halteSorted.slice(0, 40);
+    const words = q.split(' ');
+    const scored = [];
+    for (const h of halteSorted) {
+      const n = norm(h.name);
+      if (!words.every((w) => n.includes(w))) continue;
+      scored.push({ h, s: n.startsWith(q) ? 0 : n.split(' ').some((w) => w.startsWith(words[0])) ? 1 : 2 });
+    }
+    scored.sort((a, b) => a.s - b.s || a.h.name.localeCompare(b.h.name));
+    const out = scored.slice(0, 40).map((x) => x.h);
+    // nama tempat (mis. "UGM", "bandara") lewat kamus alias mesin AI
+    if (q.length >= 3) {
+      const m = E.matchPlace(M, text);
+      if (m && m.id && refsAt(m.id).length) {
+        const h = H(byName[H(m.id).name.toLowerCase()] || m.id);
+        if (!out.includes(h)) out.unshift(h);
+      }
+    }
+    return out;
+  }
+  function comboPlace() {
+    const r = comboInput.getBoundingClientRect();
+    const below = window.innerHeight - r.bottom - 12, above = r.top - 12;
+    const up = below < 180 && above > below;
+    combo.style.left = r.left + 'px'; combo.style.width = r.width + 'px';
+    combo.style.maxHeight = Math.min(300, up ? above : below) + 'px';
+    combo.style.top = up ? '' : (r.bottom + 4) + 'px';
+    combo.style.bottom = up ? (window.innerHeight - r.top + 4) + 'px' : '';
+  }
+  function comboOpen(input) {
+    comboInput = input;
+    comboItems = comboSuggest(input.value); comboActive = -1;
+    combo.innerHTML = comboItems.length
+      ? comboItems.map((h, i) => `<li role="option" id="combo-${i}" data-i="${i}"><span class="combo-name">${esc(h.name)}</span><span class="combo-refs">${refsAt(h.id).map(badge).join('')}</span></li>`).join('')
+      : '<li class="combo-empty">Halte tidak ditemukan. Coba kata lain, mis. "UGM" atau "Malioboro".</li>';
+    combo.classList.remove('hidden');
+    input.setAttribute('aria-expanded', 'true');
+    comboPlace();
+  }
+  function comboClose() {
+    combo.classList.add('hidden');
+    if (comboInput) { comboInput.setAttribute('aria-expanded', 'false'); comboInput.removeAttribute('aria-activedescendant'); }
+    comboInput = null; comboActive = -1;
+  }
+  function comboMove(d) {
+    if (!comboItems.length) return;
+    comboActive = (comboActive + d + comboItems.length) % comboItems.length;
+    $$('li', combo).forEach((li, i) => li.classList.toggle('active', i === comboActive));
+    const li = $('#combo-' + comboActive); li.scrollIntoView({ block: 'nearest' });
+    comboInput.setAttribute('aria-activedescendant', li.id);
+  }
+  function comboPick(i) {
+    const input = comboInput, h = comboItems[i];
+    if (!input || !h) return;
+    input.value = h.name;
+    comboClose();
+    if (input.id === 'pFrom' && !$('#pTo').value) $('#pTo').focus();
+  }
+  combo.addEventListener('mousedown', (e) => e.preventDefault()); // jangan sampai input kehilangan fokus
+  combo.addEventListener('click', (e) => { const li = e.target.closest('li[data-i]'); if (li) comboPick(+li.dataset.i); });
+  for (const input of [$('#pFrom'), $('#pTo')]) {
+    input.setAttribute('role', 'combobox'); input.setAttribute('aria-autocomplete', 'list');
+    input.setAttribute('aria-controls', 'halteCombo'); input.setAttribute('aria-expanded', 'false');
+    input.addEventListener('focus', () => comboOpen(input));
+    input.addEventListener('input', () => comboOpen(input));
+    input.addEventListener('blur', () => setTimeout(() => { if (comboInput === input) comboClose(); }, 120));
+    input.addEventListener('keydown', (e) => {
+      const open = comboInput === input;
+      if (e.key === 'ArrowDown') { e.preventDefault(); if (!open) comboOpen(input); comboMove(1); }
+      else if (e.key === 'ArrowUp' && open) { e.preventDefault(); comboMove(-1); }
+      else if (e.key === 'Enter' && open && comboActive >= 0) { e.preventDefault(); comboPick(comboActive); }
+      else if (e.key === 'Escape' && open) { e.stopPropagation(); comboClose(); }
+    });
+  }
+  window.addEventListener('resize', () => { if (comboInput) comboPlace(); });
+  document.addEventListener('scroll', () => { if (comboInput) comboPlace(); }, true);
 
   let pickerTimeSet = false;
   function showPicker(on) {

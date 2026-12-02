@@ -758,7 +758,6 @@
     const saving = A.found && U.found ? Math.round((1 - A.expandedCount / U.expandedCount) * 100) : 0;
     const maxExp = Math.max(A.expandedCount, U.expandedCount, B.expandedCount, 1);
     const bars = [['A*', A], ['UCS', U], ['BFS', B]].map(([n, r], k) => `<div class="b${k === 0 ? ' win' : ''}"><span>${n}</span><span class="track"><span class="fill" style="width:${Math.max(2, Math.round(r.expandedCount / maxExp * 100))}%"></span></span><span class="n">${r.expandedCount}</span></div>`).join('');
-    const firstRows = res.firstOptions.slice().sort((a, b) => a.totalMin - b.totalMin).map((o) => `<tr><td>${badge(o.ref)}</td><td class="num">${Math.round(o.totalMin)} mnt</td><td class="num">${o.transfers}×</td></tr>`).join('');
     const W = res.without, X = res.missed;
     const cf = [];
     if (W) cf.push(`<li><strong>Tanpa Jalur ${W.ref}</strong> (jalur yang paling lama dinaiki): ${W.found ? `${Math.round(W.totalMin)} menit lewat ${W.refs.map((r) => 'Jalur ' + r).join(' + ')}` : 'tidak ada rute lain'}.</li>`);
@@ -771,7 +770,7 @@
           <dt>Tujuan</dt><dd>${esc(H(res.req.to).name)} ${q.to.query && q.to.via !== 'dipilih' ? `<span class="muted small">dari "${esc(q.to.query)}" · ${viaTxt(q.to)}</span>${meter(q.to.score)}` : ''}</dd>
           ${res.arriveBy != null ? `<dt>Batas tiba</dt><dd>${fmt(res.arriveBy)}</dd>` : ''}
           <dt>Berangkat</dt><dd>${fmt(res.T)}${res.arriveBy != null && !res.arriveByFail ? ' <span class="muted small">paling lambat, hasil binary search</span>' : ''}</dd>
-          <dt>Preferensi</dt><dd>${[q.noTransfer ? 'tanpa transit' : null, q.wheelchair ? 'kursi roda' : null].filter(Boolean).join(', ') || 'tidak ada'}</dd>
+          ${q.noTransfer || q.wheelchair ? `<dt>Preferensi</dt><dd>${[q.noTransfer ? 'tanpa transit' : null, q.wheelchair ? 'kursi roda' : null].filter(Boolean).join(', ')}</dd>` : ''}
         </dl>
       </section>
       <section class="card think-sec">
@@ -792,8 +791,7 @@
         <div class="actions"><button class="chip" data-anim="astar">▶ Animasi A*</button><button class="chip" data-anim="ucs">▶ Animasi UCS</button><button class="chip" data-anim="bfs">▶ Animasi BFS</button></div>
         <div class="legend-key"><span><i style="background:var(--search)"></i>halte yang diperiksa</span><span><i style="background:var(--good)"></i>asal</span><span><i style="background:var(--bad)"></i>tujuan</span></div>
       </section>
-      ${firstRows ? `<section class="card think-sec"><p class="kicker">4 · Kalau naik jalur lain dulu</p><table class="algo"><thead><tr><th>Jalur pertama</th><th class="num">Waktu</th><th class="num">Transit</th></tr></thead><tbody>${firstRows}</tbody></table></section>` : ''}
-      ${cf.length ? `<section class="card think-sec"><p class="kicker">5 · Bagaimana kalau… (kontrafaktual)</p><ul class="facts">${cf.join('')}</ul><p class="small muted">Dihitung ulang dengan A* setelah satu kondisi diubah, supaya alasan di kartu jawaban berdasar angka, bukan karangan.</p></section>` : ''}
+      ${cf.length ? `<section class="card think-sec"><p class="kicker">4 ·Bagaimana kalau… (kontrafaktual)</p><ul class="facts">${cf.join('')}</ul><p class="small muted">Dihitung ulang dengan A* setelah satu kondisi diubah, supaya alasan di kartu jawaban berdasar angka, bukan karangan.</p></section>` : ''}
       <p class="small muted">Jadwal adalah perkiraan dari interval OSM. Data © OpenStreetMap contributors.</p>`;
     $$('[data-anim]', $('#thinking')).forEach((b) => b.addEventListener('click', () => {
       const r = { astar: A, ucs: U, bfs: B }[b.dataset.anim];
@@ -803,18 +801,16 @@
   }
 
   // ------------------------------------------------------------ TANTANG AI
-  const game = { mission: null, steps: [], verdict: null, counted: false };
-  const stats = store.get('stats', { played: 0, perfect: 0 });
+  const game = { mission: null, steps: [], verdict: null };
   function newMission() {
-    game.mission = E.randomMission(M); game.steps = []; game.verdict = null; game.counted = false; redrawGame();
+    game.mission = E.randomMission(M); game.steps = []; game.verdict = null; redrawGame();
   }
   function curHalte() { return game.steps.length ? game.steps[game.steps.length - 1].to : game.mission.from; }
   function playerLegs() { const ev = E.evaluatePlan(M, game.steps, game.mission.T, { beta: 0 }); return ev.valid ? ev.legs : []; }
 
   function redrawGame() {
     const m = game.mission; if (!m) return;
-    $('#mission').innerHTML = `<div class="mission-head"><p class="kicker">Misi</p>
-        <div class="stats" aria-label="Statistik permainan"><span>Dimainkan <b>${stats.played}</b></span><span>Sempurna <b>${stats.perfect}</b></span></div></div>
+    $('#mission').innerHTML = `<div class="mission-head"><p class="kicker">Misi</p></div>
       <div class="route-line"><i class="a"></i><span>${esc(H(m.from).name)}</span><i class="b"></i><span>${esc(H(m.to).name)}</span></div>
       <p class="small muted">Berangkat <strong>${fmt(m.T)}</strong>. Pilih jalur dan halte turun seperti penumpang sungguhan. Bus yang mengantar, kamu yang memutuskan.</p>
       <div class="actions"><button class="secondary" id="gNew">Misi baru</button></div>`;
@@ -850,9 +846,6 @@
     if ($('#gUndo')) $('#gUndo').addEventListener('click', () => { game.steps.pop(); game.verdict = null; redrawGame(); });
     if ($('#gJudge')) $('#gJudge').addEventListener('click', () => {
       game.verdict = E.judge(M, game.steps, { from: m.from, to: m.to, T: m.T });
-      if (game.verdict.score != null && !game.counted) {
-        game.counted = true; stats.played++; if (game.verdict.score >= 100) stats.perfect++; store.set('stats', stats);
-      }
       redrawGame();
       if (isMobile()) setSheet('expanded');
       setTimeout(() => $('#verdict').scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);

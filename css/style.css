@@ -228,12 +228,6 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: 12px; padding: 
 .row { display: flex; gap: 8px; align-items: flex-end; flex-wrap: wrap; }
 .seg.mode span { min-height: 36px; padding: 0 12px; font-size: 13.5px; }
 .picker .field.time input { width: 128px; }
-.toggle { position: relative; display: inline-flex; }
-.toggle input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
-.toggle span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-2); font-size: 14px; font-weight: 600; color: var(--ink-2); }
-.toggle input:checked + span { background: var(--brand-soft); border-color: var(--brand-2); color: var(--brand-2); }
-.toggle input:checked + span::before { content: "✓"; margin-right: 6px; }
-.toggle input:focus-visible + span { outline: 3px solid color-mix(in srgb, var(--brand-2) 60%, transparent); outline-offset: 2px; }
 .primary { border: 0; background: var(--brand); color: var(--on-brand); font-weight: 700; padding: 11px 16px; min-height: 44px; border-radius: 12px; }
 .primary:hover { filter: brightness(1.1); }
 .primary.wide { width: 100%; }

@@ -600,8 +600,8 @@
     }
     const [hh, mm] = ($('#pTime').value || '07:00').split(':').map(Number);
     const arrive = $('input[name=pMode]:checked').value === 'arrive';
-    const q = { from: { id: f, score: 1, via: 'dipilih', query: H(f).name }, to: { id: t, score: 1, via: 'dipilih', query: H(t).name }, T: arrive ? null : hh * 60 + mm, arriveBy: arrive ? hh * 60 + mm : null, noTransfer: $('#pNoTransfer').checked, wheelchair: $('#pWheel').checked };
-    addMsg(`${esc(H(f).name)} → ${esc(H(t).name)}, ${arrive ? `tiba sebelum ${fmt(q.arriveBy)}` : fmt(q.T)}${q.noTransfer ? ', tanpa transit' : ''}${q.wheelchair ? ', kursi roda' : ''}`, 'user');
+    const q = { from: { id: f, score: 1, via: 'dipilih', query: H(f).name }, to: { id: t, score: 1, via: 'dipilih', query: H(t).name }, T: arrive ? null : hh * 60 + mm, arriveBy: arrive ? hh * 60 + mm : null, noTransfer: false, wheelchair: false };
+    addMsg(`${esc(H(f).name)} → ${esc(H(t).name)}, ${arrive ? `tiba sebelum ${fmt(q.arriveBy)}` : fmt(q.T)}`, 'user');
     showPicker(false);
     run(q);
   });

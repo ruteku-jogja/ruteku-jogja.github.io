@@ -1,4 +1,4 @@
-/* RuteKu — antarmuka (peta, chat, Tantang AI, Cara AI berpikir) */
+/* RuteKu — antarmuka (peta, chat, Cara AI berpikir) */
 (function () {
   'use strict';
   const E = window.RuteKu;
@@ -175,7 +175,7 @@
       <span class="muted small">${wc}</span>
       <p class="kicker" style="margin-top:10px">Bus berikutnya (perkiraan)</p>
       <div class="pop-next">${rows}</div>
-      ${state.tab === 'tantang' ? '' : '<div class="popup-actions"><button data-set="from">Dari sini</button><button data-set="to">Ke sini</button></div>'}`;
+      <div class="popup-actions"><button data-set="from">Dari sini</button><button data-set="to">Ke sini</button></div>`;
     popup.setLngLat(ll(h)).setHTML(html).addTo(map);
     // pastikan popup tidak tertutup panel
     const p = map.project(ll(h)), pad = mapPadding();
@@ -405,8 +405,6 @@
     state.tab = name;
     $$('.tab').forEach((t) => { const on = t.dataset.tab === name; t.classList.toggle('active', on); t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
     $$('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + name));
-    if (name === 'tantang' && !game.mission) newMission();
-    if (name === 'tantang') redrawGame();
     if (name === 'tanya' && changed) {
       clearResult();
       if (state.last) { showPins(state.last.req.from, state.last.req.to); if (state.last.astar.found) fitTo(drawLegs([{ legs: state.last.astar.legs }])); }
@@ -753,8 +751,8 @@
     const r3 = res.kb.trace.filter((t) => t.rule === 'R3');
     if (r3.length) ruleItems.push(`<li><span class="rule-id">R3</span>${r3.length} halte tidak ramah kursi roda dihindari untuk naik, turun, dan transit.</li>`);
     const row = (name, r, cls) => r.found
-      ? `<tr class="${cls || ''}"><td>${name}</td><td class="num">${r.expandedCount}</td><td class="num">${Math.round(r.totalMin)} mnt</td><td class="num">${r.rides}×</td><td class="num">${r.ms != null ? r.ms.toFixed(1) : '–'} ms</td></tr>`
-      : `<tr><td>${name}</td><td class="num">${r.expandedCount}</td><td colspan="3">tidak ketemu</td></tr>`;
+      ? `<tr class="${cls || ''}"><td>${name}</td><td class="num">${r.expandedCount}</td><td class="num">${r.rides}×</td></tr>`
+      : `<tr><td>${name}</td><td class="num">${r.expandedCount}</td><td>tidak ketemu</td></tr>`;
     const saving = A.found && U.found ? Math.round((1 - A.expandedCount / U.expandedCount) * 100) : 0;
     const maxExp = Math.max(A.expandedCount, U.expandedCount, B.expandedCount, 1);
     const bars = [['A*', A], ['UCS', U], ['BFS', B]].map(([n, r], k) => `<div class="b${k === 0 ? ' win' : ''}"><span>${n}</span><span class="track"><span class="fill" style="width:${Math.max(2, Math.round(r.expandedCount / maxExp * 100))}%"></span></span><span class="n">${r.expandedCount}</span></div>`).join('');
@@ -780,7 +778,7 @@
         <p class="small" style="margin:10px 0 2px"><strong>Halte yang diperiksa</strong> <span class="muted">(lebih pendek = lebih hemat)</span></p>
         <div class="bars">${bars}</div>
         <table class="algo">
-          <thead><tr><th>Algoritma</th><th class="num">Diperiksa</th><th class="num">Waktu</th><th class="num">Naik</th><th class="num">Hitung</th></tr></thead>
+          <thead><tr><th>Algoritma</th><th class="num">Diperiksa</th><th class="num">Naik</th></tr></thead>
           <tbody>${row('A*', A, 'win')}${row('UCS', U)}${row('BFS', B)}</tbody>
         </table>
         ${A.found && U.found ? `<p class="small">${Math.abs(A.objective - U.objective) < 1e-6 ? '✓ Biaya A* sama dengan UCS, jadi rute A* optimal.' : '⚠ Biaya A* berbeda dengan UCS.'} A* memeriksa ${saving}% lebih sedikit halte. BFS mencari jumlah naik bus paling sedikit, bukan waktu tercepat.</p>` : ''}
@@ -793,83 +791,6 @@
       if (isMobile()) setSheet('collapsed');
       animateSearch(r, res.req.from, res.req.to);
     }));
-  }
-
-  // ------------------------------------------------------------ TANTANG AI
-  const game = { mission: null, steps: [], verdict: null };
-  function newMission() {
-    game.mission = E.randomMission(M); game.steps = []; game.verdict = null; redrawGame();
-  }
-  function curHalte() { return game.steps.length ? game.steps[game.steps.length - 1].to : game.mission.from; }
-  function playerLegs() { const ev = E.evaluatePlan(M, game.steps, game.mission.T, { beta: 0 }); return ev.valid ? ev.legs : []; }
-
-  function redrawGame() {
-    const m = game.mission; if (!m) return;
-    $('#mission').innerHTML = `<div class="mission-head"><p class="kicker">Misi</p></div>
-      <div class="route-line"><i class="a"></i><span>${esc(H(m.from).name)}</span><i class="b"></i><span>${esc(H(m.to).name)}</span></div>
-      <p class="small muted">Berangkat <strong>${fmt(m.T)}</strong>. Pilih jalur dan halte turun seperti penumpang sungguhan. Bus yang mengantar, kamu yang memutuskan.</p>
-      <div class="actions"><button class="secondary" id="gNew">Misi baru</button></div>`;
-    $('#gNew').addEventListener('click', newMission);
-    const here = curHalte();
-    const done = here === m.to;
-    // pilihan jalur: di halte ini + halte berdekatan (jalan kaki)
-    const opts = [];
-    for (const ref of refsAt(here)) opts.push({ ref, from: here, walk: null });
-    for (const w of M.walk[here] || []) for (const ref of refsAt(w.to)) opts.push({ ref, from: w.to, walk: w.m });
-    const stepsHtml = game.steps.map((s) => `<li>${badge(s.ref)}<span>${esc(H(s.from).name)} → ${esc(H(s.to).name)}</span></li>`).join('');
-    $('#builder').innerHTML = `<p class="kicker">Rute kamu</p>
-      <ul class="steps">${stepsHtml || '<li class="muted">Belum ada langkah. Pilih jalur pertama di bawah.</li>'}</ul>
-      ${done ? `<p class="here"><strong>Kamu sudah sampai di tujuan.</strong></p>` : `
-        <p class="here">Posisi sekarang: <strong>${esc(H(here).name)}</strong></p>
-        <label class="lbl" for="gRoute">Naik jalur</label>
-        <select id="gRoute">${opts.map((o, i) => `<option value="${i}">Jalur ${o.ref}${o.walk ? ` di ${esc(H(o.from).name)} (jalan ${o.walk} m)` : ''}</option>`).join('')}</select>
-        <label class="lbl" for="gStop">Turun di</label>
-        <select id="gStop"></select>`}
-      <div class="row-btn">
-        ${done ? '' : '<button class="primary" id="gAdd">Tambah langkah</button>'}
-        ${game.steps.length ? '<button class="secondary" id="gUndo">Batalkan langkah</button>' : ''}
-        ${game.steps.length ? `<button class="${done ? 'primary' : 'secondary'}" id="gJudge">Nilai rute saya</button>` : ''}
-      </div>`;
-    const fillStops = () => {
-      const o = opts[+$('#gRoute').value]; const r = M.routes[o.ref]; const i = r.stops.indexOf(o.from);
-      const list = [];
-      for (let j = i + 1; j <= r.stops.length; j++) { const h = r.stops[j % r.stops.length]; list.push({ h, n: j - i }); }
-      $('#gStop').innerHTML = list.map((x) => `<option value="${x.h}"${x.h === m.to ? ' selected' : ''}>${x.h === m.to ? '★ ' : ''}${esc(H(x.h).name)} (${x.n} halte)${x.h === m.to ? ' · tujuan' : ''}</option>`).join('');
-    };
-    if (!done && opts.length) { fillStops(); $('#gRoute').addEventListener('change', fillStops); }
-    if ($('#gAdd')) $('#gAdd').addEventListener('click', () => { const o = opts[+$('#gRoute').value]; game.steps.push({ type: 'ride', ref: o.ref, from: o.from, to: $('#gStop').value }); game.verdict = null; redrawGame(); });
-    if ($('#gUndo')) $('#gUndo').addEventListener('click', () => { game.steps.pop(); game.verdict = null; redrawGame(); });
-    if ($('#gJudge')) $('#gJudge').addEventListener('click', () => {
-      game.verdict = E.judge(M, game.steps, { from: m.from, to: m.to, T: m.T });
-      redrawGame();
-      if (isMobile()) setSheet('expanded');
-      setTimeout(() => $('#verdict').scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
-    });
-    renderVerdict();
-    // peta
-    clearResult();
-    showPins(m.from, m.to);
-    const groups = [];
-    if (game.verdict && game.verdict.ai && game.verdict.ai.found) groups.push({ legs: game.verdict.ai.legs });
-    groups.push({ legs: playerLegs(), ghost: !!game.verdict });
-    const pts = [[H(m.from).lat, H(m.from).lon], [H(m.to).lat, H(m.to).lon]].concat(drawLegs(groups));
-    fitTo(pts);
-  }
-
-  function renderVerdict() {
-    const v = game.verdict; const box = $('#verdict');
-    if (!v) { box.innerHTML = ''; return; }
-    const cls = v.kind === 'invalid' ? 'bad' : (v.score >= 90 ? 'good' : v.score >= 70 ? 'mid' : 'bad');
-    box.innerHTML = `<div class="verdict ${cls}">
-      <h3>${esc(v.title)}</h3>
-      ${v.score != null ? `<div class="score"><div class="ring" style="--p:${v.score}" role="img" aria-label="Skor ${v.score} dari 100"><b>${v.score}</b></div><div><div class="label">${esc(v.label || '')}</div><div class="small muted">skor = waktu AI ÷ waktumu × 100</div></div></div>` : ''}
-      <p>${esc(v.msg)}</p>
-      ${v.ai && v.ai.found ? `<div class="why-title">Rute saya (${Math.round(v.ai.totalMin)} menit)</div>${timelineHtml(v.ai.legs, game.mission.T)}` : ''}
-      <p class="small muted">Di peta: garis berwarna = rute AI, garis putus-putus gelap = rutemu.</p>
-      <div class="actions"><button class="secondary" id="gAgain">Coba lagi misi ini</button><button class="primary" id="gNext">Misi berikutnya</button></div>
-    </div>`;
-    $('#gAgain').addEventListener('click', () => { game.steps = []; game.verdict = null; redrawGame(); });
-    $('#gNext').addEventListener('click', newMission);
   }
 
   if (isMobile()) setSheet('peek');

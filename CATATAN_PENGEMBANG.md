@@ -58,7 +58,8 @@ Item bertanda ✓ di tabel sudah selesai. Tambahan di luar daftar:
 - Contoh pertanyaan menjadi kartu di layar sambutan dan hilang setelah pertanyaan pertama, jadi tidak lagi menutupi jawaban.
 - Tombol peta "lokasi saya" membuka popup halte terdekat beserta bus berikutnya.
 - Form halte: pratinjau asal–tujuan, tombol tukar, jam berangkat otomatis = jam sekarang, sakelar "Tanpa transit"/"Kursi roda" dengan area sentuh 44 px.
-- Tantang AI: skor berbentuk cincin, rute AI ditampilkan sebagai garis waktu, statistik "dimainkan/sempurna" disimpan di browser.
+- Tantang AI: dihapus dari aplikasi atas masukan kelompok (hasil terasa berubah-ubah saat dicoba). Fungsi `judge` dan `randomMission` masih ada di `js/engine.js` untuk eksperimen E3.
+- Tabel perbandingan di Cara AI berpikir: kolom Waktu dan Hitung dihapus atas masukan kelompok; tersisa Diperiksa dan Naik.
 - Cara AI berpikir: grafik batang jumlah halte yang diperiksa A*/UCS/BFS dan keterangan warna di peta.
 - Pilihan tema (otomatis/terang/gelap) di dialog Tentang; pintasan `/` untuk mengetik, `Esc` menutup form halte.
 - Saat dibuka lewat `file://`, aplikasi memberi tahu cara menjalankan server lokal (server tile OSM menolak halaman tanpa referer; CARTO kini butuh API key, jadi tidak bisa dipakai sebagai cadangan).

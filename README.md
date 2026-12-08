@@ -12,7 +12,6 @@ RuteKu menjawab *"naik jalur apa, dari halte mana, jam berapa"* untuk Trans Jogj
 - **Cara AI berpikir.** Menampilkan apa yang dipahami dari kalimat, aturan yang aktif, tabel A* vs UCS vs BFS, dan animasi halte yang diperiksa tiap algoritma di peta.
 - **Lokasi saya dan jadwal halte.** Tombol panah mengisi halte terdekat dari GPS sebagai asal. Ketuk halte di peta untuk melihat perkiraan bus berikutnya per jalur. Halte transit ditandai titik gelap yang lebih besar.
 - **13 jalur, garis mengikuti jalan.** 1A, 1B, 2A, 2B, 3A, 3B, 4A, 4B, 5B, 8, 10, 11, 15 (359 halte). Tombol *Jalur* memilih jalur yang tampil. Peta vektor OpenFreeMap (terang dan gelap asli), tanpa API key.
-- **Tantang AI.** Pemain mendapat misi, lalu menyusun rute seperti penumpang (naik jalur apa, turun di mana). AI menilai dengan lima kasus: tidak valid, sama persis, beda tapi sama cepat, lebih lambat, atau lebih cepat dari AI (seharusnya mustahil, dan dicatat sebagai bug).
 
 ## Cara menjalankan
 
@@ -46,8 +45,8 @@ python -m http.server 8000
 ```
 index.html              halaman aplikasi
 css/style.css           tampilan (mobile-first, mode gelap; panel bawah bisa diseret di HP, panel samping di layar ≥ 900 px)
-js/engine.js            mesin AI: graf, A*/UCS/BFS, aturan + forward chaining, parser, penjelasan, penilai Tantang AI
-js/app.js               antarmuka: peta MapLibre, chat, animasi, Tantang AI
+js/engine.js            mesin AI: graf, A*/UCS/BFS, aturan + forward chaining, parser, penjelasan
+js/app.js               antarmuka: peta MapLibre, chat, animasi, Cara AI berpikir
 js/data.js              data jalur (dibangkitkan dari data/data.json)
 data/data.json          halte, urutan jalur, interval, jam operasional, geometri jalan (dari OSM)
 vendor/                 MapLibre GL JS 4.7.1 (disimpan lokal, tidak bergantung CDN)
@@ -78,7 +77,6 @@ Data: 13 jalur, 359 halte (1 Desember 2026).
 
 - **E1:** A* dan UCS memberi biaya yang sama di **300/300** pasangan acak. A* memeriksa rata-rata **33% lebih sedikit** halte (119,1 vs 177,5). Rute BFS (naik paling sedikit) lebih lambat > 0,5 menit dari A* di **191/300** pasangan.
 - **E2:** brute force **1.308** rute alternatif dengan ≤ 2× naik bus pada 150 pasangan: **0** yang lebih cepat dari A*.
-- **E3:** contoh kelima kasus penilaian Tantang AI ada di `results/e3_tantang.csv`.
 
 Grafik: `figures/01_astar_vs_ucs.png`, `figures/02_bfs_vs_astar.png`, `figures/03_bruteforce_gap.png`.
 
@@ -101,7 +99,7 @@ node tools/experiments.js && python tools/plot_results.py
 1. **Jadwal adalah perkiraan.** Interval dan jam operasional dari OSM; bus pertama dianggap lewat terminal 05.30, lalu tiap interval. Waktu tempuh = jarak garis lurus × 1,3 ÷ 20 km/jam + 30 detik per halte.
 2. **Data komunitas.** OSM bukan data resmi Dishub DIY. Cek info resmi Trans Jogja sebelum bepergian.
 3. **13 jalur dari OSM**, belum seluruh jaringan Trans Jogja. Waktu tempuh masih dari jarak garis lurus × 1,3 (bukan panjang jalan sebenarnya) supaya model tetap sederhana dan heuristik A* tetap admissible.
-4. **Penalti transit** membuat optimalitas sedikit bergantung pada urutan label bila β > 0; dengan β = 0 (dipakai di Tantang AI) A* tepat optimal terhadap waktu.
+4. **Penalti transit** membuat optimalitas sedikit bergantung pada urutan label bila β > 0; dengan β = 0 A* tepat optimal terhadap waktu.
 
 ## Lisensi dan atribusi
 

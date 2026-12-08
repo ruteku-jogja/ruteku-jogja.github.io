@@ -54,7 +54,7 @@ flowchart TB
         direction TB
         subgraph PRES["Lapisan Presentasi"]
             HTML["index.html + css/style.css<br/>struktur dan tampilan"]
-            APP["js/app.js<br/>pengendali UI: chat, form Pilih halte,<br/>kartu jawaban, tab Cara AI berpikir, Tantang AI"]
+            APP["js/app.js<br/>pengendali UI: chat, form Pilih halte,<br/>kartu jawaban, tab Cara AI berpikir"]
             MAP["MapLibre GL<br/>vendor/maplibre-gl.js<br/>menggambar peta dan rute"]
         end
         subgraph LOGIC["Lapisan Logika AI: js/engine.js"]
@@ -62,7 +62,6 @@ flowchart TB
             KB["Basis pengetahuan<br/>aturan R1–R5, forwardChain"]
             SRCH["Pencarian rute<br/>A*, UCS, BFS"]
             EXP["Penjelas<br/>explain + kontrafaktual"]
-            JDG["Penilai Tantang AI<br/>judge, evaluatePlan"]
         end
         subgraph DATA["Lapisan Data"]
             DJS[("js/data.js<br/>359 halte, 13 jalur")]
@@ -83,8 +82,6 @@ flowchart TB
     NLP --> KB
     KB --> SRCH
     SRCH --> EXP
-    APP --> JDG
-    JDG --> SRCH
     EXP --> APP
     DJS --> LOGIC
     DJS --> APP
@@ -99,9 +96,9 @@ flowchart TB
 | Lapisan | Komponen | Tanggung jawab |
 |---|---|---|
 | Presentasi | `index.html`, `css/style.css` | Struktur halaman, tema gelap/terang, tata letak desktop dan ponsel |
-| Presentasi | `js/app.js` | Menerima input, memanggil mesin AI, menampilkan jawaban, peta, animasi pencarian, dan mode Tantang AI |
+| Presentasi | `js/app.js` | Menerima input, memanggil mesin AI, menampilkan jawaban, peta, dan animasi pencarian |
 | Presentasi | MapLibre GL (`vendor/`) | Menggambar peta, garis jalur, dan halte |
-| Logika AI | `js/engine.js` | Model graf, pemahaman bahasa, forward chaining, A\*/UCS/BFS, penjelasan, penilaian. Tidak bergantung pada tampilan, jadi bisa dipakai juga oleh `tools/experiments.js` di Node.js |
+| Logika AI | `js/engine.js` | Model graf, pemahaman bahasa, forward chaining, A\*/UCS/BFS, dan penjelasan. Tidak bergantung pada tampilan, jadi bisa dipakai juga oleh `tools/experiments.js` di Node.js |
 | Data | `js/data.js` | Data halte dan jalur hasil olahan OpenStreetMap |
 | Data | `sw.js`, `manifest.webmanifest` | Progressive Web App: bisa dipasang di ponsel dan tetap terbuka saat sinyal lemah (network-first) |
 | Eksternal | GitHub Pages | Hosting statis di `ruteku-jogja.github.io` |
@@ -373,31 +370,6 @@ flowchart TB
     OUT --> E
 ```
 
-### 6.6 Mode Tantang AI (`judge`)
-
-```mermaid
-flowchart TB
-    S(["Mulai"])
-    P0["Buat misi acak:<br/>asal, tujuan, jam berangkat"]
-    IN[/"Pengguna memilih jalur<br/>dan halte turun, langkah demi langkah"/]
-    D0{"Pengguna menekan<br/>Nilai rute?"}
-    P1["Hitung waktu rute pengguna<br/>dan rute A*"]
-    D1{"Rute pengguna<br/>valid dan sampai tujuan?"}
-    O1[/"Tampilkan kesalahan,<br/>mis. bus belum beroperasi R1"/]
-    D2{"Sama cepat<br/>dengan A*?"}
-    O2[/"Skor 100: Sempurna"/]
-    O3[/"Skor = waktu A* ÷ waktu pengguna × 100,<br/>tunjukkan langkah yang berbeda"/]
-    E(["Selesai"])
-
-    S --> P0 --> IN --> D0
-    D0 -- "Tidak" --> IN
-    D0 -- "Ya" --> P1 --> D1
-    D1 -- "Tidak" --> O1 --> E
-    D1 -- "Ya" --> D2
-    D2 -- "Ya" --> O2 --> E
-    D2 -- "Tidak" --> O3 --> E
-```
-
 ---
 
 ## 7. Penjelasan tiap tahap
@@ -458,7 +430,6 @@ Alasan di kartu jawaban selalu berasal dari pencarian ulang (lihat 6.5), sehingg
 - **Kartu jawaban:** perkiraan waktu dan transit, garis waktu langkah perjalanan, dan alasan.
 - **Peta:** rute dengan warna tiap jalur, halte naik dan turun, serta animasi halte yang diperiksa algoritma.
 - **Tab Cara AI berpikir:** yang dipahami AI, aturan yang aktif, dan perbandingan A\*/UCS/BFS beserta animasi pencariannya.
-- **Tab Tantang AI:** pengguna menyusun rute sendiri, lalu dinilai dibanding rute A\*.
 
 ---
 
@@ -470,7 +441,6 @@ Eksperimen dijalankan dengan `node tools/experiments.js`, memakai mesin yang sam
 |---|---|
 | E1: A\* vs UCS vs BFS pada 300 pasangan asal–tujuan acak | Biaya A\* sama dengan UCS di **300 dari 300** pasangan. Rata-rata halte diperiksa: A\* 119,1; UCS 177,5; BFS 171,2. BFS lebih lambat dari A\* di 191 pasangan |
 | E2: brute force semua rute dengan ≤ 2× naik bus | 1.308 rute dievaluasi, **tidak ada** yang lebih cepat dari A\* |
-| E3: lima kasus penilaian Tantang AI | Mencakup rute lebih lambat, tidak valid, sama cepat, sama persis, dan di luar jam operasional |
 
 ![A* vs UCS](figures/01_astar_vs_ucs.png)
 

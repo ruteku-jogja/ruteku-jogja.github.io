@@ -758,10 +758,6 @@
     const saving = A.found && U.found ? Math.round((1 - A.expandedCount / U.expandedCount) * 100) : 0;
     const maxExp = Math.max(A.expandedCount, U.expandedCount, B.expandedCount, 1);
     const bars = [['A*', A], ['UCS', U], ['BFS', B]].map(([n, r], k) => `<div class="b${k === 0 ? ' win' : ''}"><span>${n}</span><span class="track"><span class="fill" style="width:${Math.max(2, Math.round(r.expandedCount / maxExp * 100))}%"></span></span><span class="n">${r.expandedCount}</span></div>`).join('');
-    const W = res.without, X = res.missed;
-    const cf = [];
-    if (W) cf.push(`<li><strong>Tanpa Jalur ${W.ref}</strong> (jalur yang paling lama dinaiki): ${W.found ? `${Math.round(W.totalMin)} menit lewat ${W.refs.map((r) => 'Jalur ' + r).join(' + ')}` : 'tidak ada rute lain'}.</li>`);
-    if (X && X.found) cf.push(`<li><strong>Tertinggal bus Jalur ${X.ref}</strong> pukul ${fmt(X.depart)}: tiba ±${fmt(X.arrive)} (${Math.round(X.arrive - A.arrive)} menit lebih lambat).</li>`);
     $('#thinking').innerHTML = `
       <section class="card think-sec">
         <p class="kicker">1 · Yang saya pahami</p>
@@ -791,7 +787,6 @@
         <div class="actions"><button class="chip" data-anim="astar">▶ Animasi A*</button><button class="chip" data-anim="ucs">▶ Animasi UCS</button><button class="chip" data-anim="bfs">▶ Animasi BFS</button></div>
         <div class="legend-key"><span><i style="background:var(--search)"></i>halte yang diperiksa</span><span><i style="background:var(--good)"></i>asal</span><span><i style="background:var(--bad)"></i>tujuan</span></div>
       </section>
-      ${cf.length ? `<section class="card think-sec"><p class="kicker">4 ·Bagaimana kalau… (kontrafaktual)</p><ul class="facts">${cf.join('')}</ul><p class="small muted">Dihitung ulang dengan A* setelah satu kondisi diubah, supaya alasan di kartu jawaban berdasar angka, bukan karangan.</p></section>` : ''}
       <p class="small muted">Jadwal adalah perkiraan dari interval OSM. Data © OpenStreetMap contributors.</p>`;
     $$('[data-anim]', $('#thinking')).forEach((b) => b.addEventListener('click', () => {
       const r = { astar: A, ucs: U, bfs: B }[b.dataset.anim];

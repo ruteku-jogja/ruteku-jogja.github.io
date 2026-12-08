@@ -1,5 +1,7 @@
 # Pipeline RuteKu: dari input sampai output
 
+> Versi lengkap dengan diagram arsitektur dan flowchart ada di [DOKUMENTASI.md](DOKUMENTASI.md).
+
 Catatan ini menjelaskan cara kerja RuteKu tahap demi tahap, sebagai bahan slide presentasi. Kodenya ada di `js/engine.js` (otak AI) dan `js/app.js` (tampilan).
 
 Alur singkat:
@@ -92,7 +94,6 @@ Setelah rute terbaik ditemukan, A\* **dijalankan ulang dengan satu kondisi diuba
   - Yang dipahami AI dari input.
   - Aturan yang aktif.
   - Perbandingan A\*/UCS/BFS beserta animasi pencariannya.
-  - Kontrafaktual.
 - **Tab "Tantang AI":** pengguna menyusun rute sendiri, lalu dinilai dengan membandingkannya dengan rute A\*.
 
 Aplikasi: https://ruteku-jogja.github.io/

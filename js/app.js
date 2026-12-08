@@ -740,8 +740,6 @@
   // ------------------------------------------------------------ CARA AI BERPIKIR
   function renderThinking(res) {
     const q = res.q, A = res.astar, U = res.ucs, B = res.bfs;
-    const viaTxt = (p) => p.via === 'alias' ? 'kamus alias' : p.via === 'fuzzy' ? 'kemiripan teks' : p.via === 'tebakan' ? 'tebakan, dikonfirmasi' : 'dipilih dari daftar';
-    const meter = (s) => `<span class="meter" title="${Math.round(s * 100)}%"><span style="width:${Math.round(s * 100)}%"></span></span>`;
     const ruleItems = res.kb.trace.filter((t) => !t.quiet).map((t) => `<li><span class="rule-id">${t.rule}</span>${esc(t.why)}<br><code>${esc(t.fact)}</code></li>`);
     const r2 = res.kb.trace.filter((t) => t.rule === 'R2');
     const transferHubs = {};
@@ -760,10 +758,10 @@
       <section class="card think-sec">
         <p class="kicker">1 · Yang saya pahami</p>
         <dl class="understood">
-          <dt>Asal</dt><dd>${esc(H(res.req.from).name)} ${q.from.query && q.from.via !== 'dipilih' ? `<span class="muted small">dari "${esc(q.from.query)}" · ${viaTxt(q.from)}</span>${meter(q.from.score)}` : ''}</dd>
-          <dt>Tujuan</dt><dd>${esc(H(res.req.to).name)} ${q.to.query && q.to.via !== 'dipilih' ? `<span class="muted small">dari "${esc(q.to.query)}" · ${viaTxt(q.to)}</span>${meter(q.to.score)}` : ''}</dd>
+          <dt>Asal</dt><dd>${esc(H(res.req.from).name)} ${q.from.query && q.from.via !== 'dipilih' ? `<span class="muted small">dari "${esc(q.from.query)}"</span>` : ''}</dd>
+          <dt>Tujuan</dt><dd>${esc(H(res.req.to).name)} ${q.to.query && q.to.via !== 'dipilih' ? `<span class="muted small">dari "${esc(q.to.query)}"</span>` : ''}</dd>
           ${res.arriveBy != null ? `<dt>Batas tiba</dt><dd>${fmt(res.arriveBy)}</dd>` : ''}
-          <dt>Berangkat</dt><dd>${fmt(res.T)}${res.arriveBy != null && !res.arriveByFail ? ' <span class="muted small">paling lambat, hasil binary search</span>' : ''}</dd>
+          <dt>Berangkat</dt><dd>${fmt(res.T)}${res.arriveBy != null && !res.arriveByFail ? ' <span class="muted small">paling lambat</span>' : ''}</dd>
           ${q.noTransfer || q.wheelchair ? `<dt>Preferensi</dt><dd>${[q.noTransfer ? 'tanpa transit' : null, q.wheelchair ? 'kursi roda' : null].filter(Boolean).join(', ')}</dd>` : ''}
         </dl>
       </section>
